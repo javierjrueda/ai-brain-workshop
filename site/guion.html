@@ -20,10 +20,10 @@
   <p class="lead">Una idea por bloque. Si vas tarde, recorta por la columna de la derecha, nunca la demo.</p>
 
   <div class="timeline" aria-hidden="true">
-    <span style="flex:10"></span><span style="flex:10"></span><span style="flex:15"></span><span style="flex:15"></span><span style="flex:15"></span><span style="flex:10"></span><span style="flex:15"></span>
+    <span style="flex:15"></span><span style="flex:7"></span><span style="flex:8"></span><span style="flex:12"></span><span style="flex:8"></span><span style="flex:14"></span><span style="flex:8"></span><span style="flex:18"></span>
   </div>
   <div class="timeline-labels" aria-hidden="true">
-    <span style="flex:10">0</span><span style="flex:10">10</span><span style="flex:15">20</span><span style="flex:15">35</span><span style="flex:15">50</span><span style="flex:10">65</span><span style="flex:15">75</span><span>90</span>
+    <span style="flex:15">0</span><span style="flex:7">15</span><span style="flex:8">22</span><span style="flex:12">30</span><span style="flex:8">42</span><span style="flex:14">50</span><span style="flex:8">64</span><span style="flex:18">72</span><span>90</span>
   </div>
 
   <h2>Bloques</h2>
@@ -31,52 +31,59 @@
     <thead><tr><th>Min</th><th>Bloque</th><th>Diapositivas</th><th>Qué hacer</th><th>Si vas tarde</th></tr></thead>
     <tbody>
       <tr>
-        <td>0 a 10</td>
-        <td><strong>La idea</strong>y casos reales</td>
-        <td class="slides"><a href="index.html#portada">Portada</a><br><a href="index.html#idea">La idea</a><br><a href="index.html#con-y-sin">Con y sin</a><br><a href="index.html#que-es-un-cerebro">Una carpeta</a><br><a href="index.html#piezas">Piezas</a><br><a href="index.html#marta">Marta</a> y 4 casos</td>
-        <td><ul><li>La frase: la IA ya es muy lista, le falta tu contexto.</li><li>Con y sin: léelo en voz alta, deja que vean la diferencia.</li><li>Casos de Marta: un minuto cada uno, lee la frase entre comillas.</li></ul></td>
-        <td>Enseña solo dos casos (asistencia y retomar) y salta a <a href="index.html#el-patron">el patrón</a>.</td>
+        <td>0 a 15</td>
+        <td><strong>La idea</strong>y cómo funciona por dentro</td>
+        <td class="slides"><a href="index.html#portada">Portada</a><br><a href="index.html#idea">La idea</a><br><a href="index.html#con-y-sin">Con y sin</a><br><a href="index.html#que-es-un-cerebro">Una carpeta</a><br><a href="index.html#piezas">Piezas</a><br><a href="index.html#por-dentro">Por dentro</a><br><a href="index.html#mapa-ia">Mapa</a><br><a href="index.html#modelo-y-api">Modelo y API</a><br><a href="index.html#herramientas-y-mcp">MCP</a><br><a href="index.html#chat-y-agente">Chat y agente</a></td>
+        <td><ul><li>La frase: la IA ya es muy lista, le falta tu contexto.</li><li>Con y sin: léelo en voz alta, deja que vean la diferencia.</li><li>Por dentro: el mapa y una comparación por palabra. Un minuto por pantalla.</li></ul></td>
+        <td>Salta <a href="index.html#modelo-y-api">modelo y API</a>: el mapa ya lo cuenta. Remite a la guía 00.</td>
       </tr>
       <tr>
-        <td>10 a 20</td>
+        <td>15 a 22</td>
+        <td><strong>Casos reales</strong>Marta y otro perfil</td>
+        <td class="slides"><a href="index.html#marta">Marta</a><br><a href="index.html#caso-asistencia">4 casos</a><br><a href="index.html#caso-correo">Correo</a><br><a href="index.html#mas-agentes">Más agentes</a><br><a href="index.html#el-patron">El patrón</a></td>
+        <td><ul><li>Marta: lee la frase entre comillas de cada caso, sin detenerte.</li><li>Correo: insiste en que nada se envía sin que lo revises.</li><li>Cierra con el patrón de cuatro pasos.</li></ul></td>
+        <td>Dos casos de Marta (asistencia y retomar), el correo y <a href="index.html#el-patron">el patrón</a>.</td>
+      </tr>
+      <tr>
+        <td>22 a 30</td>
         <td><strong>Instalar</strong>Claude y abrir una carpeta</td>
         <td class="slides"><a href="index.html#instalar">Instala</a><br><a href="index.html#chat-y-code">Chat y Code</a></td>
-        <td><ul><li>Pega el enlace del repositorio en el chat de la videollamada.</li><li>Comparte pantalla: descarga ZIP, pestaña Code, elegir carpeta, saludo.</li><li>Pregunta quién ya lo tiene abierto. Quien vaya lento, que mire y lo haga luego.</li></ul></td>
-        <td>No esperes a que todos lo instalen: sigue y que lo hagan durante el bloque siguiente.</td>
+        <td><ul><li>Pega el enlace del repositorio en el chat de la videollamada.</li><li>Comparte pantalla: descarga ZIP, pestaña Code, elegir carpeta, saludo.</li></ul></td>
+        <td>No esperes a que todos lo instalen: que lo hagan durante el bloque siguiente.</td>
       </tr>
       <tr>
-        <td>20 a 35</td>
+        <td>30 a 42</td>
         <td><strong>Markdown</strong>y el cerebro</td>
-        <td class="slides"><a href="index.html#markdown">Markdown</a><br><a href="index.html#como-se-organiza">Organización</a><br><a href="index.html#cuatro-ideas">Cuatro ideas</a><br><a href="index.html#dos-reglas">Dos reglas</a><br><a href="index.html#crece-solo">Crece solo</a></td>
-        <td><ul><li>Markdown: solo reconocerlo, no escribirlo.</li><li>Abre <code>brain/</code> en la app y enseña el CLAUDE.md real.</li><li>Lanza el ejercicio 01 en directo: que Claude te haga dos o tres preguntas.</li></ul></td>
+        <td class="slides"><a href="index.html#el-cerebro">Portadilla</a><br><a href="index.html#markdown">Markdown</a><br><a href="index.html#como-se-organiza">Organización</a><br><a href="index.html#cuatro-ideas">Cuatro ideas</a><br><a href="index.html#dos-reglas">Dos reglas</a><br><a href="index.html#crece-solo">Crece solo</a></td>
+        <td><ul><li>Markdown: solo reconocerlo, no escribirlo.</li><li>Abre <code>brain/</code> en la app y enseña el CLAUDE.md real.</li><li>Lanza el ejercicio 01 en directo: dos o tres preguntas.</li></ul></td>
         <td>Salta <a href="index.html#cuatro-ideas">cuatro ideas</a>: está en la guía 04.</td>
       </tr>
       <tr>
-        <td>35 a 50</td>
+        <td>42 a 50</td>
         <td><strong>GitHub</strong>en ligero</td>
         <td class="slides"><a href="index.html#github">GitHub</a><br><a href="index.html#repo-privado">Repo privado</a></td>
-        <td><ul><li>Tres palabras: main, pull, push. Y commit como foto con frase.</li><li>Enséñalo en GitHub Desktop o pidiéndoselo a Claude, sin terminal.</li><li>Insiste: el cerebro, siempre en repo privado.</li></ul></td>
-        <td>Quédate en el dibujo y la regla del repo privado. El resto, en la guía de GitHub.</td>
+        <td><ul><li>Tres palabras: main, pull, push. Y commit como foto con frase.</li><li>Insiste: el cerebro, siempre en repo privado.</li></ul></td>
+        <td>Solo el dibujo y la regla del repo privado.</td>
       </tr>
       <tr>
-        <td>50 a 65</td>
+        <td>50 a 64</td>
         <td><strong>Demo</strong>del audio al cerebro</td>
         <td class="slides"><a href="index.html#audio">Del audio</a><br><a href="index.html#demo">En directo</a></td>
-        <td><ul><li>Graba una nota de voz de un minuto o usa <code>demo/sample-voice-note.md</code>.</li><li>Pega el prompt de la diapositiva y deja que vean los archivos cambiar.</li><li>Cierra con la prueba: «¿Qué decidí sobre X y cuál es el siguiente paso?»</li></ul></td>
+        <td><ul><li>Graba una nota de voz de un minuto o usa <code>demo/sample-voice-note.md</code>.</li><li>Pega el prompt y deja que vean los archivos cambiar.</li><li>Cierra con la prueba: «¿Qué decidí sobre X y cuál es el siguiente paso?»</li></ul></td>
         <td>No recortes este bloque. Es el momento «ajá».</td>
       </tr>
       <tr>
-        <td>65 a 75</td>
+        <td>64 a 72</td>
         <td><strong>Superpoderes</strong>vista previa</td>
-        <td class="slides"><a href="index.html#superpoderes">Índice</a><br><a href="index.html#permisos">Permisos</a><br><a href="index.html#tokens">Tokens</a><br><a href="index.html#servidor">Servidor</a><br><a href="index.html#artifacts">Artifacts</a><br><a href="index.html#app-iphone">iPhone</a></td>
-        <td><ul><li>Solo la idea de cada pieza: un minuto y medio por diapositiva.</li><li>Tokens: la regla de los secretos es lo único obligatorio.</li><li>Anuncia que esto es material para una segunda sesión.</li></ul></td>
-        <td>Enseña solo el índice de Superpoderes y el dibujo del servidor.</td>
+        <td class="slides"><a href="index.html#superpoderes">Índice</a><br><a href="index.html#permisos">Permisos</a><br><a href="index.html#tokens">Tokens</a><br><a href="index.html#servidor">Servidor</a><br><a href="index.html#servidor-cual">Cuál uso</a><br><a href="index.html#artifacts">Artifacts</a><br><a href="index.html#app-iphone">iPhone</a></td>
+        <td><ul><li>Solo la idea de cada pieza: un minuto por pantalla.</li><li>Tokens: la regla de los secretos es lo único obligatorio.</li><li>Anuncia que esto es para una segunda sesión.</li></ul></td>
+        <td>Solo el índice de Superpoderes y el dibujo del servidor.</td>
       </tr>
       <tr>
-        <td>75 a 90</td>
-        <td><strong>Preguntas</strong>y ejercicios</td>
-        <td class="slides"><a href="index.html#ejercicios">Ejercicios</a><br><a href="index.html#preguntas">Preguntas</a></td>
-        <td><ul><li>Deja la diapositiva de ejercicios mientras respondes.</li><li>Recuerda: «Quiero hacer el ejercicio 1» es la forma de empezar en casa.</li></ul></td>
+        <td>72 a 90</td>
+        <td><strong>Ejercicios</strong>recursos y preguntas</td>
+        <td class="slides"><a href="index.html#ejercicios">Ejercicios</a><br><a href="index.html#recursos">Recursos</a><br><a href="index.html#preguntas">Preguntas</a></td>
+        <td><ul><li>Ejercicios: «Quiero hacer el ejercicio 1» es la forma de empezar en casa.</li><li>Recursos: deja la pantalla mientras respondes.</li></ul></td>
         <td>Lo que no dé tiempo, al chat o por correo.</td>
       </tr>
     </tbody>

@@ -31,6 +31,8 @@
   <symbol id="i-doc" viewBox="0 0 48 48"><g><path vector-effect="non-scaling-stroke" d="M12 5h17l9 9v29H12z"/><path vector-effect="non-scaling-stroke" d="M29 5v9h9M17 22h15M17 28h15M17 34h10"/></g></symbol>
   <symbol id="i-lock" viewBox="0 0 48 48"><g><rect vector-effect="non-scaling-stroke" x="10" y="21" width="28" height="21" rx="2"/><path vector-effect="non-scaling-stroke" d="M16 21v-6a8 8 0 0 1 16 0v6"/></g></symbol>
   <symbol id="i-sheet" viewBox="0 0 48 48"><g><rect vector-effect="non-scaling-stroke" x="7" y="8" width="34" height="32" rx="2"/><path vector-effect="non-scaling-stroke" d="M7 17h34M7 26h34M7 33h34M18 8v32"/></g></symbol>
+  <symbol id="i-plug" viewBox="0 0 48 48"><g><path vector-effect="non-scaling-stroke" d="M18 5v9M30 5v9"/><path vector-effect="non-scaling-stroke" d="M12 14h24v8a12 12 0 0 1-24 0z"/><path vector-effect="non-scaling-stroke" d="M24 34v9"/></g></symbol>
+  <symbol id="i-mail" viewBox="0 0 48 48"><g><rect vector-effect="non-scaling-stroke" x="6" y="11" width="36" height="26" rx="2"/><path vector-effect="non-scaling-stroke" d="M7 13l17 13 17-13"/></g></symbol>
   <defs>
     <marker id="ah" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
       <path vector-effect="non-scaling-stroke" d="M1 1 L11 6 L1 11" fill="none" stroke="#0c1340" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -42,7 +44,7 @@
 
 <!-- ================================================================ 01 -->
 <section class="slide slide--cover" id="portada" data-title="Portada">
-  <canvas class="dither" data-dither="moon" aria-hidden="true"></canvas>
+  <figure class="cover-art"><img src="assets/img/atlas.jpg" alt="Grabado de un Atlas que carga a hombros un cerebro gigante" width="1047" height="1300"></figure>
   <div class="slide-head">
     <span class="eyebrow">Taller · 90 minutos · Sin código</span>
   </div>
@@ -62,14 +64,15 @@
     <header><h2>Hoy, en <em>90 minutos</em></h2></header>
     <ol class="agenda">
       <li><a href="#idea"><span class="eyebrow">01</span><span><strong>La idea</strong><small>Por qué le falta tu contexto</small></span></a></li>
-      <li><a href="#marta"><span class="eyebrow">02</span><span><strong>Casos reales</strong><small>Sin una línea de código</small></span></a></li>
-      <li><a href="#instalar"><span class="eyebrow">03</span><span><strong>Instala Claude</strong><small>Y abre una carpeta</small></span></a></li>
-      <li><a href="#markdown"><span class="eyebrow">04</span><span><strong>Markdown y el cerebro</strong><small>Cómo se escribe, cómo se ordena</small></span></a></li>
-      <li><a href="#github"><span class="eyebrow">05</span><span><strong>GitHub sin miedo</strong><small>main, pull y push</small></span></a></li>
-      <li><a href="#audio"><span class="eyebrow">06</span><span><strong>Del audio al cerebro</strong><small>Demo en directo</small></span></a></li>
-      <li><a href="#superpoderes"><span class="eyebrow">07</span><span><strong>Superpoderes</strong><small>Para quien quiera ir más allá</small></span></a></li>
-      <li><a href="#ejercicios"><span class="eyebrow">08</span><span><strong>Ejercicios</strong><small>Para seguir en casa</small></span></a></li>
-      <li><a href="#preguntas"><span class="eyebrow">09</span><span><strong>Preguntas</strong><small>Todas valen</small></span></a></li>
+      <li><a href="#por-dentro"><span class="eyebrow">02</span><span><strong>Cómo funciona por dentro</strong><small>Modelo, API, MCP y agentes</small></span></a></li>
+      <li><a href="#marta"><span class="eyebrow">03</span><span><strong>Casos reales</strong><small>Sin una línea de código</small></span></a></li>
+      <li><a href="#instalar"><span class="eyebrow">04</span><span><strong>Instala Claude</strong><small>Y abre una carpeta</small></span></a></li>
+      <li><a href="#el-cerebro"><span class="eyebrow">05</span><span><strong>Markdown y el cerebro</strong><small>Cómo se escribe, cómo se ordena</small></span></a></li>
+      <li><a href="#github"><span class="eyebrow">06</span><span><strong>GitHub sin miedo</strong><small>main, pull y push</small></span></a></li>
+      <li><a href="#audio"><span class="eyebrow">07</span><span><strong>Del audio al cerebro</strong><small>Demo en directo</small></span></a></li>
+      <li><a href="#superpoderes"><span class="eyebrow">08</span><span><strong>Superpoderes</strong><small>Para quien quiera ir más allá</small></span></a></li>
+      <li><a href="#ejercicios"><span class="eyebrow">09</span><span><strong>Ejercicios</strong><small>Para seguir en casa</small></span></a></li>
+      <li><a href="#recursos"><span class="eyebrow">10</span><span><strong>Recursos y preguntas</strong><small>Para seguir aprendiendo</small></span></a></li>
     </ol>
   </div>
 </section>
@@ -149,6 +152,7 @@
       <div class="track">
         <div class="track-head"><strong>Pista 1 · Base</strong><span class="eyebrow">Sin código · hoy</span></div>
         <ul class="bricks">
+          <li><a class="brick brick--solid" href="../base/00-how-ai-works.md">Cómo funciona<small>guía 00</small></a></li>
           <li><a class="brick brick--key" href="../base/01-context-and-brain.md">Tu cerebro<small>guía 01</small></a></li>
           <li><a class="brick brick--solid" href="../base/02-markdown.md">Markdown<small>guía 02</small></a></li>
           <li><a class="brick brick--solid" href="../base/03-claude-app-and-claude-code.md">La app de Claude<small>guía 03</small></a></li>
@@ -175,9 +179,141 @@
   </div>
 </section>
 
-<!-- ================================================================ 02 Casos reales -->
+<!-- ================================================================ 02 Cómo funciona por dentro -->
+<section class="slide slide--dark" id="por-dentro" data-title="Cómo funciona por dentro">
+  <div class="slide-head"><span class="eyebrow">02 · Cómo funciona por dentro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <div class="cols cols-7-5 align-center">
+      <header>
+        <h2>Cómo funciona <em>por dentro</em></h2>
+        <p class="lead">Cinco palabras que vas a oír a todas horas: modelo, API, herramientas, MCP y agente. Sin tecnicismos y con una comparación para cada una.</p>
+      </header>
+      <figure class="art"><img src="assets/img/anatomia.jpg" alt="Grabado anatómico de una cabeza y un torso, en blanco sobre negro" width="570" height="801" loading="lazy"></figure>
+    </div>
+    <p class="more"><a href="../base/00-how-ai-works.md">Guía 00 · Cómo funciona la IA</a><a href="../glossary.md">Glosario</a></p>
+  </div>
+</section>
+
+<section class="slide" id="mapa-ia" data-title="De tu mensaje a tus archivos">
+  <div class="slide-head"><span class="eyebrow">02 · Cómo funciona por dentro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <header>
+      <h2>De tu mensaje <em>a tus archivos</em></h2>
+      <p class="lead">La app es la ventana. El modelo piensa. Las herramientas son las manos.</p>
+    </header>
+    <div class="fig-wrap" style="--ar: 3.16">
+      <svg class="fig fig-wide" viewBox="0 0 1200 380" role="img" aria-label="Tú escribes en la app de Claude. La app habla con el modelo a través de la API. El modelo pide usar herramientas, integradas o por MCP, que tocan tus archivos y tus apps. Los resultados vuelven al modelo.">
+        <use href="#i-person" x="55" y="60" width="110" height="110"/>
+        <text class="lbl" x="110" y="215" text-anchor="middle">Tú</text>
+        <text class="cap" x="110" y="245" text-anchor="middle">escribes o hablas</text>
+
+        <use href="#i-bubble" x="300" y="60" width="110" height="110"/>
+        <text class="lbl" x="355" y="215" text-anchor="middle">App de Claude</text>
+        <text class="cap" x="355" y="245" text-anchor="middle">chat, Cowork, Code</text>
+
+        <rect class="lime" x="540" y="55" width="120" height="120" rx="3"/>
+        <use href="#i-spark" x="545" y="60" width="110" height="110"/>
+        <text class="lbl" x="600" y="215" text-anchor="middle">Modelo</text>
+        <text class="cap" x="600" y="245" text-anchor="middle">el LLM: piensa</text>
+
+        <use href="#i-plug" x="790" y="60" width="110" height="110"/>
+        <text class="lbl" x="845" y="215" text-anchor="middle">Herramientas</text>
+        <text class="cap" x="845" y="245" text-anchor="middle">integradas o MCP</text>
+
+        <use href="#i-folder" x="1035" y="60" width="110" height="110"/>
+        <text class="lbl" x="1090" y="215" text-anchor="middle">Tus archivos</text>
+        <text class="cap" x="1090" y="245" text-anchor="middle">y tus apps</text>
+
+        <line class="ink" x1="175" y1="115" x2="290" y2="115" marker-end="url(#ah)"/>
+        <line class="ink" x1="420" y1="115" x2="530" y2="115" marker-end="url(#ah)"/>
+        <text class="big" x="475" y="98" text-anchor="middle" style="font-size:38px">API</text>
+        <line class="ink" x1="670" y1="115" x2="780" y2="115" marker-end="url(#ah)"/>
+        <line class="ink" x1="910" y1="115" x2="1025" y2="115" marker-end="url(#ah)"/>
+
+        <path class="ink dash brand" d="M1090 275 V320 H600 V285" marker-end="url(#ah)"/>
+        <text class="cap" x="845" y="350" text-anchor="middle" style="fill:var(--brand)">los resultados vuelven al modelo</text>
+      </svg>
+      <svg class="fig fig-tall" viewBox="0 0 400 820" role="img" aria-label="Tú escribes en la app de Claude. La app habla con el modelo a través de la API. El modelo pide usar herramientas, integradas o por MCP, que tocan tus archivos y tus apps. Los resultados vuelven al modelo.">
+        <use href="#i-person" x="30" y="10" width="90" height="90"/>
+        <text class="lbl" x="145" y="52" style="font-size:24px">Tú</text>
+        <text class="cap" x="145" y="78">escribes o hablas</text>
+
+        <use href="#i-bubble" x="30" y="175" width="90" height="90"/>
+        <text class="lbl" x="145" y="217" style="font-size:24px">App de Claude</text>
+        <text class="cap" x="145" y="243">chat, Cowork, Code</text>
+
+        <rect class="lime" x="25" y="335" width="100" height="100" rx="3"/>
+        <use href="#i-spark" x="30" y="340" width="90" height="90"/>
+        <text class="lbl" x="145" y="382" style="font-size:24px">Modelo</text>
+        <text class="cap" x="145" y="408">el LLM: piensa</text>
+
+        <use href="#i-plug" x="30" y="505" width="90" height="90"/>
+        <text class="lbl" x="145" y="547" style="font-size:24px">Herramientas</text>
+        <text class="cap" x="145" y="573">integradas o MCP</text>
+
+        <use href="#i-folder" x="30" y="670" width="90" height="90"/>
+        <text class="lbl" x="145" y="712" style="font-size:24px">Tus archivos</text>
+        <text class="cap" x="145" y="738">y tus apps</text>
+
+        <line class="ink" x1="75" y1="108" x2="75" y2="168" marker-end="url(#ah)"/>
+        <line class="ink" x1="75" y1="273" x2="75" y2="328" marker-end="url(#ah)"/>
+        <text class="big" x="100" y="312" style="font-size:30px">API</text>
+        <line class="ink" x1="75" y1="443" x2="75" y2="498" marker-end="url(#ah)"/>
+        <line class="ink" x1="75" y1="603" x2="75" y2="663" marker-end="url(#ah)"/>
+        <path class="ink dash brand" d="M330 715 H385 V385 H325" marker-end="url(#ah)"/>
+        <text class="cap" x="360" y="790" text-anchor="end" style="fill:var(--brand)">los resultados vuelven</text>
+      </svg>
+    </div>
+    <p class="more"><span>Claude, GPT y Gemini son familias de modelos. La app de Claude es una de las ventanas para hablar con ellos.</span></p>
+  </div>
+</section>
+
+<section class="slide" id="modelo-y-api" data-title="El modelo y la API">
+  <div class="slide-head"><span class="eyebrow">02 · Cómo funciona por dentro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <h2>El modelo y <em>la API</em></h2>
+    <div class="cols cols-2">
+      <div class="cell"><span class="eyebrow">Modelo · LLM</span><h3>Un compañero nuevo que lo ha leído todo</h3><p>Un programa entrenado con muchísimo texto que predice las palabras siguientes. Con eso le basta para escribir, resumir, razonar y programar. No se acuerda de ti: para eso está el cerebro.</p></div>
+      <div class="cell"><span class="eyebrow">API</span><h3>La puerta de atrás del restaurante</h3><p>En el comedor, que es la app, hablas tú. Por la puerta de atrás entran otros programas, sin la app. Se paga por uso y hace falta una llave: un token.</p></div>
+    </div>
+    <p class="lead">Ojo: a veces se equivoca con total seguridad. Pide fuentes y <mark>revisa lo importante</mark>.</p>
+  </div>
+</section>
+
+<section class="slide" id="herramientas-y-mcp" data-title="Herramientas y MCP">
+  <div class="slide-head"><span class="eyebrow">02 · Cómo funciona por dentro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <h2>Herramientas <em>y MCP</em></h2>
+    <div class="cols cols-2">
+      <div class="cell"><span class="eyebrow">Herramientas</span><h3>Las manos del modelo</h3><p>Solo, el modelo únicamente escribe texto. Las herramientas le dejan actuar: buscar en la web, leer un archivo, mirar tu calendario. La app las usa cuando el modelo lo pide y tú lo permites.</p></div>
+      <div class="cell is-key"><span class="eyebrow">MCP</span><h3>Un enchufe estándar, como el USB-C</h3><p>Cada servidor MCP es una caja de herramientas: una para el correo, otra para Blender, otra para tu CRM. Los conectores de la app de Claude son MCP. Por eso MCP es una herramienta más.</p></div>
+    </div>
+    <ul class="bricks" aria-label="Ejemplos de servidores MCP">
+      <li><span class="brick">Correo</span></li><li><span class="brick">Calendario</span></li><li><span class="brick">Drive</span></li><li><span class="brick">Blender</span></li><li><span class="brick">Rhino</span></li><li><span class="brick">Tu CRM</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="slide" id="chat-y-agente" data-title="Chat, agente, Cowork y Code">
+  <div class="slide-head"><span class="eyebrow">02 · Cómo funciona por dentro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <h2>Chat, agente, <em>Cowork y Code</em></h2>
+    <div class="cols cols-2 versus">
+      <div class="side"><span class="eyebrow">Chat · una pregunta, una respuesta</span><p class="verdict">«Dame una receta con lo que hay en mi nevera.»</p></div>
+      <div class="side with"><span class="eyebrow">Agente · un encargo con pasos</span><p class="verdict">«Mira mi calendario, busca a quién no he visto este mes y prepara las invitaciones.»</p></div>
+    </div>
+    <div class="cols cols-3">
+      <div class="cell"><span class="eyebrow">Chat</span><h3>Un asesor al teléfono</h3><p>Ve lo que le pegas y lo que traen los conectores.</p></div>
+      <div class="cell"><span class="eyebrow">Cowork</span><h3>Un asistente en tu mesa</h3><p>Trabaja en una carpeta y con tus apps de oficina, sin ver nunca un comando.</p></div>
+      <div class="cell is-key"><span class="eyebrow">Claude Code</span><h3>El mismo asistente, que además construye</h3><p>Lee el cerebro y puede ejecutar programas. Es el que usamos hoy.</p></div>
+    </div>
+    <p class="more"><span>Un agente planifica, actúa, comprueba y repite hasta terminar. Tú revisas al final.</span><a href="https://anthropic.skilljar.com/introduction-to-claude-cowork">Curso gratis · Introducción a Cowork</a></p>
+  </div>
+</section>
+
+<!-- ================================================================ 03 Casos reales -->
 <section class="slide" id="marta" data-title="Marta no programa">
-  <div class="slide-head"><span class="eyebrow">02 · Casos reales</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-head"><span class="eyebrow">03 · Casos reales</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
     <h2>Marta <em>no programa</em></h2>
     <div class="cols cols-7-5 align-center">
@@ -197,7 +333,7 @@
 </section>
 
 <section class="slide" id="caso-asistencia" data-title="Caso 1 · Asistencia al 75 %">
-  <div class="slide-head"><span class="eyebrow">02 · Caso 1 · Asistencia</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-head"><span class="eyebrow">03 · Caso 1 · Asistencia</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
     <div class="cols cols-7-5">
       <p class="case-quote">¿Quién de mi equipo ha venido al menos al 75 % de las clases este trimestre?</p>
@@ -218,7 +354,7 @@
 </section>
 
 <section class="slide" id="caso-formacion" data-title="Caso 2 · Horas de formación">
-  <div class="slide-head"><span class="eyebrow">02 · Caso 2 · Horas de formación</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-head"><span class="eyebrow">03 · Caso 2 · Horas de formación</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
     <div class="cols cols-7-5">
       <p class="case-quote">Hazme una tabla con todas las formaciones del año: persona, curso, fecha y horas. Es para el informe de la subvención.</p>
@@ -239,7 +375,7 @@
 </section>
 
 <section class="slide" id="caso-seguimiento" data-title="Caso 3 · Reuniones de seguimiento">
-  <div class="slide-head"><span class="eyebrow">02 · Caso 3 · Reuniones de seguimiento</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-head"><span class="eyebrow">03 · Caso 3 · Reuniones de seguimiento</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
     <div class="cols cols-7-5">
       <p class="case-quote">¿Con quién de mi equipo no he tenido reunión de seguimiento este mes? Búscame huecos.</p>
@@ -260,7 +396,7 @@
 </section>
 
 <section class="slide" id="caso-retomar" data-title="Caso 4 · Retomar una conversación">
-  <div class="slide-head"><span class="eyebrow">02 · Caso 4 · Retomar una conversación</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-head"><span class="eyebrow">03 · Caso 4 · Retomar una conversación</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
     <div class="cols cols-7-5">
       <p class="case-quote">¿Te acuerdas de lo que hablamos del proveedor nuevo? Retómalo, tengo novedades.</p>
@@ -280,8 +416,39 @@
   </div>
 </section>
 
+<section class="slide" id="caso-correo" data-title="Otro perfil · Gestor de correo">
+  <div class="slide-head"><span class="eyebrow">03 · Otro perfil · Correo</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <header>
+      <span class="eyebrow">Un ingeniero con perfil de diseño · caso anónimo</span>
+      <h2>Un gestor de correo <em>que no envía nada solo</em></h2>
+    </header>
+    <ol class="pipe" style="--n: 5">
+      <li><svg class="icon"><use href="#i-mail"/></svg><span class="eyebrow">01</span><strong>Llega un correo</strong><span>a tu bandeja, como siempre</span></li>
+      <li><svg class="icon"><use href="#i-doc"/></svg><span class="eyebrow">02</span><strong>Lo clasifica</strong><span>cliente, proyecto, factura o ruido</span></li>
+      <li><svg class="icon"><use href="#i-bubble"/></svg><span class="eyebrow">03</span><strong>Prepara la respuesta</strong><span>un borrador con tu tono</span></li>
+      <li><svg class="icon"><use href="#i-folder"/></svg><span class="eyebrow">04</span><strong>Sigue el proyecto</strong><span>si es un proyecto, apunta el siguiente paso en el cerebro</span></li>
+      <li><svg class="icon"><use href="#i-person"/></svg><span class="eyebrow">05</span><strong><mark>Tú revisas</mark></strong><span>y envías tú. Siempre.</span></li>
+    </ol>
+    <p class="more"><a href="../base/exercises/10-email-manager.md">Ejercicio 10 · Tu gestor de correo</a></p>
+  </div>
+</section>
+
+<section class="slide" id="mas-agentes" data-title="Otro perfil · Tres agentes más">
+  <div class="slide-head"><span class="eyebrow">03 · Otro perfil · Más agentes</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <h2>Tres agentes más <em>para su día a día</em></h2>
+    <div class="cols cols-3">
+      <div class="cell"><span class="eyebrow">LinkedIn</span><h3>Borradores de posts</h3><p>Con su voz y su trabajo real, sacados del cerebro. Él elige, edita y publica.</p></div>
+      <div class="cell"><span class="eyebrow">Investigación</span><h3>Su newsletter personal</h3><p>Cada semana, lo nuevo de lo que le interesa: diseño, deporte, moda e ingeniería. Escrita para él.</p></div>
+      <div class="cell is-key"><span class="eyebrow">Aprender</span><h3>Un tutor que le mantiene al día</h3><p>Por ejemplo, IA en CAD: SolidWorks, Fusion 360, Rhino y Blender, y los servidores MCP que dejan a Claude manejar Blender y Rhino.</p></div>
+    </div>
+    <p class="more"><a href="../base/exercises/11-linkedin-posts.md">Ejercicio 11 · Posts de LinkedIn</a><a href="../base/exercises/08-weekly-sources-digest.md">Ejercicio 08 · Tu newsletter</a><a href="../base/exercises/12-personal-ai-tutor.md">Ejercicio 12 · Tu tutor</a><a href="../base/exercises/09-ai-radar.md">Ejercicio 09 · Radar de IA</a></p>
+  </div>
+</section>
+
 <section class="slide" id="el-patron" data-title="Siempre el mismo patrón">
-  <div class="slide-head"><span class="eyebrow">02 · El patrón</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-head"><span class="eyebrow">03 · El patrón</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
     <h2>Siempre es <em>el mismo patrón</em></h2>
     <div class="cols cols-4">
@@ -294,9 +461,9 @@
   </div>
 </section>
 
-<!-- ================================================================ 03 Instalar -->
+<!-- ================================================================ 04 Instalar -->
 <section class="slide" id="instalar" data-title="Instala Claude y abre una carpeta">
-  <div class="slide-head"><span class="eyebrow">03 · Manos a la obra</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-head"><span class="eyebrow">04 · Manos a la obra</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
     <h2>Instala Claude y <em>abre una carpeta</em></h2>
     <div class="cols cols-4">
@@ -310,7 +477,7 @@
 </section>
 
 <section class="slide" id="chat-y-code" data-title="Chat y Code">
-  <div class="slide-head"><span class="eyebrow">03 · Manos a la obra</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-head"><span class="eyebrow">04 · Manos a la obra</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
     <h2>El mismo Claude, <em>sentado en tu mesa</em></h2>
     <div class="cols cols-2">
@@ -324,9 +491,22 @@
   </div>
 </section>
 
-<!-- ================================================================ 04 Markdown y cerebro -->
+<!-- ================================================================ 05 Markdown y cerebro -->
+<section class="slide" id="el-cerebro" data-title="Tu cerebro, por escrito">
+  <div class="slide-head"><span class="eyebrow">05 · Markdown y el cerebro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <div class="cols cols-7-5 align-center">
+      <header>
+        <h2>Tu cerebro, <em>por escrito</em></h2>
+        <p class="lead">Markdown para escribirlo, carpetas para ordenarlo y dos frases para que crezca solo.</p>
+      </header>
+      <figure class="art"><img src="assets/img/cabezas.jpg" alt="Grabado de una cabeza partida en dos que deja ver el cerebro, con líneas de medida" width="736" height="736" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
 <section class="slide" id="markdown" data-title="Markdown en una pantalla">
-  <div class="slide-head"><span class="eyebrow">04 · Markdown</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-head"><span class="eyebrow">05 · Markdown</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
     <h2>Markdown <em>en una pantalla</em></h2>
     <div class="cols cols-2">
@@ -363,7 +543,7 @@
 </section>
 
 <section class="slide" id="como-se-organiza" data-title="Cómo se organiza un cerebro">
-  <div class="slide-head"><span class="eyebrow">04 · El cerebro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-head"><span class="eyebrow">05 · El cerebro</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
     <h2>Cómo se <em>organiza</em> un cerebro</h2>
     <div class="cols cols-7-5 align-center">
@@ -389,7 +569,7 @@
 </section>
 
 <section class="slide" id="cuatro-ideas" data-title="Cuatro ideas que lo hacen funcionar">
-  <div class="slide-head"><span class="eyebrow">04 · El cerebro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-head"><span class="eyebrow">05 · El cerebro</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
     <h2>Cuatro ideas que <em>lo hacen funcionar</em></h2>
     <div class="cols cols-4">
@@ -402,7 +582,7 @@
 </section>
 
 <section class="slide" id="dos-reglas" data-title="Dos reglas de oro">
-  <div class="slide-head"><span class="eyebrow">04 · El cerebro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-head"><span class="eyebrow">05 · El cerebro</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
     <h2>Dos reglas <em>de oro</em></h2>
     <div class="cols cols-2">
@@ -413,7 +593,7 @@
 </section>
 
 <section class="slide" id="crece-solo" data-title="El cerebro crece solo">
-  <div class="slide-head"><span class="eyebrow">04 · El cerebro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-head"><span class="eyebrow">05 · El cerebro</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
     <span class="eyebrow">El cerebro crece solo. Solo necesitas dos frases:</span>
     <p class="phrase"><span class="q">«</span>Guárdalo en mi cerebro.<span class="q">»</span></p>
@@ -422,9 +602,9 @@
   </div>
 </section>
 
-<!-- ================================================================ 05 GitHub -->
+<!-- ================================================================ 06 GitHub -->
 <section class="slide" id="github" data-title="GitHub sin miedo">
-  <div class="slide-head"><span class="eyebrow">05 · Guárdalo en la nube</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
+  <div class="slide-head"><span class="eyebrow">06 · Guárdalo en la nube</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
   <div class="slide-body">
     <header>
       <h2>GitHub <em>sin miedo</em></h2>
@@ -484,7 +664,7 @@
 </section>
 
 <section class="slide" id="repo-privado" data-title="Tu cerebro, en un repo privado">
-  <div class="slide-head"><span class="eyebrow">05 · Guárdalo en la nube</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
+  <div class="slide-head"><span class="eyebrow">06 · Guárdalo en la nube</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
   <div class="slide-body">
     <h2>Tu cerebro, en un repo <em>privado</em></h2>
     <div class="cols cols-2">
@@ -502,9 +682,9 @@
   </div>
 </section>
 
-<!-- ================================================================ 06 Audio -->
+<!-- ================================================================ 07 Audio -->
 <section class="slide" id="audio" data-title="Del audio al cerebro">
-  <div class="slide-head"><span class="eyebrow">06 · Del audio al cerebro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-head"><span class="eyebrow">07 · Del audio al cerebro</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
     <header>
       <h2>Del audio <em>al cerebro</em></h2>
@@ -521,7 +701,7 @@
 </section>
 
 <section class="slide" id="demo" data-title="Demo en directo">
-  <div class="slide-head"><span class="eyebrow">06 · Demo en directo</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-head"><span class="eyebrow">07 · Demo en directo</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
     <h2>Ahora, <em>en directo</em></h2>
     <div class="cols cols-7-5">
@@ -547,9 +727,9 @@ Haz tres cosas:
   </div>
 </section>
 
-<!-- ================================================================ 07 Superpoderes -->
+<!-- ================================================================ 08 Superpoderes -->
 <section class="slide slide--dark" id="superpoderes" data-title="Superpoderes">
-  <div class="slide-head"><span class="eyebrow">07 · Pista 2</span><span class="eyebrow">Opcional</span></div>
+  <div class="slide-head"><span class="eyebrow">08 · Pista 2</span><span class="eyebrow">Opcional</span></div>
   <div class="slide-body">
     <header>
       <h2><em>Superpoderes</em></h2>
@@ -567,7 +747,7 @@ Haz tres cosas:
 </section>
 
 <section class="slide" id="permisos" data-title="Claude Code, con permisos">
-  <div class="slide-head"><span class="eyebrow">07 · Superpoderes · 01</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
+  <div class="slide-head"><span class="eyebrow">08 · Superpoderes · 01</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
   <div class="slide-body">
     <header>
       <h2>Claude Code, <em>con permisos</em></h2>
@@ -583,7 +763,7 @@ Haz tres cosas:
 </section>
 
 <section class="slide" id="tokens" data-title="Tokens y .env">
-  <div class="slide-head"><span class="eyebrow">07 · Superpoderes · 03</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
+  <div class="slide-head"><span class="eyebrow">08 · Superpoderes · 03</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
   <div class="slide-body">
     <h2>Tokens y <em>.env</em></h2>
     <div class="cols cols-7-5 align-center">
@@ -607,7 +787,7 @@ Haz tres cosas:
 </section>
 
 <section class="slide" id="servidor" data-title="Servidor, red privada y dominio">
-  <div class="slide-head"><span class="eyebrow">07 · Superpoderes · 04 a 06</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
+  <div class="slide-head"><span class="eyebrow">08 · Superpoderes · 04 a 06</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
   <div class="slide-body">
     <header>
       <h2>Servidor, red privada <em>y dominio</em></h2>
@@ -677,7 +857,7 @@ Haz tres cosas:
 </section>
 
 <section class="slide" id="servidor-cual" data-title="¿Cuál uso?">
-  <div class="slide-head"><span class="eyebrow">07 · Superpoderes · 04 a 06</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
+  <div class="slide-head"><span class="eyebrow">08 · Superpoderes · 04 a 06</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
   <div class="slide-body">
     <h2>Tres piezas, <em>tres trabajos</em></h2>
     <dl class="defs">
@@ -693,7 +873,7 @@ Haz tres cosas:
 </section>
 
 <section class="slide" id="artifacts" data-title="Artifacts">
-  <div class="slide-head"><span class="eyebrow">07 · Superpoderes · 07</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
+  <div class="slide-head"><span class="eyebrow">08 · Superpoderes · 07</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
   <div class="slide-body">
     <header>
       <h2>Artifacts: <em>prototipos en segundos</em></h2>
@@ -708,7 +888,7 @@ Haz tres cosas:
 </section>
 
 <section class="slide" id="app-iphone" data-title="Tu app en el iPhone">
-  <div class="slide-head"><span class="eyebrow">07 · Superpoderes · 08</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
+  <div class="slide-head"><span class="eyebrow">08 · Superpoderes · 08</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
   <div class="slide-body">
     <div class="cols cols-7-5 align-center">
       <div class="stack-lg">
@@ -736,9 +916,9 @@ Haz tres cosas:
   </div>
 </section>
 
-<!-- ================================================================ 08 Ejercicios -->
+<!-- ================================================================ 09 Ejercicios -->
 <section class="slide" id="ejercicios" data-title="Ejercicios">
-  <div class="slide-head"><span class="eyebrow">08 · Ejercicios</span><span class="eyebrow">Para seguir en casa</span></div>
+  <div class="slide-head"><span class="eyebrow">09 · Ejercicios</span><span class="eyebrow">Para seguir en casa</span></div>
   <div class="slide-body">
     <header>
       <h2>Tu turno: <em>ejercicios</em></h2>
@@ -746,23 +926,41 @@ Haz tres cosas:
     </header>
     <ol class="ex-list">
       <li><a href="../base/exercises/01-introduce-yourself.md"><span class="n">01</span><strong>Preséntate a la IA</strong><span class="level" title="Nivel 1 de 4"><i class="on"></i><i></i><i></i><i></i></span></a></li>
-      <li><a href="../base/exercises/02-with-and-without-brain.md"><span class="n">02</span><strong>La misma pregunta, con y sin cerebro</strong><span class="level" title="Nivel 1 de 4"><i class="on"></i><i></i><i></i><i></i></span></a></li>
+      <li><a href="../base/exercises/02-with-and-without-brain.md"><span class="n">02</span><strong>Con y sin cerebro</strong><span class="level" title="Nivel 1 de 4"><i class="on"></i><i></i><i></i><i></i></span></a></li>
       <li><a href="../base/exercises/03-audio-to-brain.md"><span class="n">03</span><strong>Del audio al cerebro</strong><span class="level" title="Nivel 2 de 4"><i class="on"></i><i class="on"></i><i></i><i></i></span></a></li>
       <li><a href="../base/exercises/04-automate-a-boring-task.md"><span class="n">04</span><strong>Quítate una tarea aburrida</strong><span class="level" title="Nivel 1 de 4"><i class="on"></i><i></i><i></i><i></i></span></a></li>
       <li><a href="../base/exercises/05-screen-cvs.md"><span class="n">05</span><strong>Criba CVs para un puesto</strong><span class="level" title="Nivel 2 de 4"><i class="on"></i><i class="on"></i><i></i><i></i></span></a></li>
       <li><a href="../base/exercises/06-linkedin-candidates.md"><span class="n">06</span><strong>Candidatos en LinkedIn</strong><span class="level" title="Nivel 2 de 4"><i class="on"></i><i class="on"></i><i></i><i></i></span></a></li>
       <li><a href="../base/exercises/07-your-project-as-a-company.md"><span class="n">07</span><strong>Tu proyecto como empresa</strong><span class="level" title="Nivel 2 de 4"><i class="on"></i><i class="on"></i><i></i><i></i></span></a></li>
-      <li><a href="../base/exercises/08-weekly-sources-digest.md"><span class="n">08</span><strong>Resumen semanal de tus fuentes</strong><span class="level" title="Nivel 2 de 4"><i class="on"></i><i class="on"></i><i></i><i></i></span></a></li>
+      <li><a href="../base/exercises/08-weekly-sources-digest.md"><span class="n">08</span><strong>Tu newsletter personal</strong><span class="level" title="Nivel 2 de 4"><i class="on"></i><i class="on"></i><i></i><i></i></span></a></li>
       <li><a href="../base/exercises/09-ai-radar.md"><span class="n">09</span><strong>Radar de IA para tu sector</strong><span class="level" title="Nivel 3 de 4"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></a></li>
+      <li><a href="../base/exercises/10-email-manager.md"><span class="n">10</span><strong>Tu gestor de correo</strong><span class="level" title="Nivel 2 de 4"><i class="on"></i><i class="on"></i><i></i><i></i></span></a></li>
+      <li><a href="../base/exercises/11-linkedin-posts.md"><span class="n">11</span><strong>Borradores de LinkedIn</strong><span class="level" title="Nivel 1 de 4"><i class="on"></i><i></i><i></i><i></i></span></a></li>
+      <li><a href="../base/exercises/12-personal-ai-tutor.md"><span class="n">12</span><strong>Tu tutor de IA</strong><span class="level" title="Nivel 1 de 4"><i class="on"></i><i></i><i></i><i></i></span></a></li>
       <li><a href="../superpowers/09-challenge-make-it-an-app.md"><span class="n">Reto</span><strong>Conviértelo en app</strong><span class="level" title="Nivel 4 de 4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></a></li>
     </ol>
   </div>
 </section>
 
-<!-- ================================================================ 09 Preguntas -->
+<!-- ================================================================ 10 Recursos -->
+<section class="slide" id="recursos" data-title="Recursos para seguir aprendiendo">
+  <div class="slide-head"><span class="eyebrow">10 · Para seguir aprendiendo</span><span class="eyebrow">Recursos</span></div>
+  <div class="slide-body">
+    <h2>Recursos para <em>seguir aprendiendo</em></h2>
+    <div class="cols cols-3">
+      <div class="cell"><span class="eyebrow">Empieza aquí</span><h3><a href="https://academy.claude.com/">Cursos gratis de Anthropic</a></h3><p>Claude 101, AI Fluency y la introducción a Cowork, en Claude Academy.</p></div>
+      <div class="cell"><span class="eyebrow">Entender cómo funciona</span><h3><a href="https://www.youtube.com/watch?v=zjkBMFhNj_g">Una hora con Karpathy</a></h3><p>Intro to Large Language Models: qué es un LLM, explicado con claridad. En inglés.</p></div>
+      <div class="cell"><span class="eyebrow">Estar al día</span><h3><a href="https://www.oneusefulthing.org">One Useful Thing</a></h3><p>La newsletter de Ethan Mollick sobre IA en el trabajo, para gente no técnica.</p></div>
+    </div>
+    <p class="lead">Antes de que algo importe, que lo revise alguien: Claude en una conversación nueva, las fuentes originales o <mark>una persona que sepa del tema</mark>.</p>
+    <p class="more"><a href="../resources.md">Lista completa · resources.md</a><a href="../glossary.md">Glosario</a><a href="../base/00-how-ai-works.md">Guía 00 · Cómo funciona la IA</a></p>
+  </div>
+</section>
+
+<!-- ================================================================ 10 Preguntas -->
 <section class="slide slide--dark slide--cover" id="preguntas" data-title="Preguntas">
   <canvas class="dither" data-dither="hills" aria-hidden="true"></canvas>
-  <div class="slide-head"><span class="eyebrow">09 · Preguntas</span></div>
+  <div class="slide-head"><span class="eyebrow">10 · Preguntas</span></div>
   <div class="slide-body">
     <div class="cover-copy" data-dither-copy>
       <h1>¿<em>Preguntas</em>?</h1>
