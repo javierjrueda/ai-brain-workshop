@@ -1,4 +1,4 @@
-# Exercise 8 · AI radar for your field 🟠
+# Exercise 9 · AI radar for your field 🟠
 
 **Goal:** a small agent that follows AI news about **your** tools (for example Figma, Blender or Rhino if you're a designer; Excel or your HR tool if you work in an office).
 
@@ -20,3 +20,6 @@ is, whether it's useful for me (yes/no/maybe) and how I could try it in
 ## ✅ You've got it if…
 - You have a radar file with news filtered for you.
 - You've tried at least one.
+
+
+🏠 [Track 1](../README.md)

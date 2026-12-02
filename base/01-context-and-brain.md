@@ -29,4 +29,4 @@ flowchart TB
 ## The trick: the brain grows by itself
 You don't have to write it all today, and you don't have to read it. Whenever you talk to Claude, say: *"Save this in my brain."* Next time, just ask: *"Remember what we said about X? Let's pick it up."*
 
-➡️ Next: [02 · Markdown](02-markdown.md)
+🏠 [Track 1](README.md) · ➡️ [02 · Markdown](02-markdown.md)

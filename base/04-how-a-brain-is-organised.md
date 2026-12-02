@@ -1,4 +1,4 @@
-# 09 · How a brain is organised
+# 04 · How a brain is organised
 
 **In one sentence:** a brain is folders of Markdown files, where each important folder has a `CLAUDE.md` that works as its signpost.
 
@@ -40,6 +40,6 @@ A client links to its project; the project links to its meetings. Relative links
 When a brain grows into a team brain, the same idea scales: separate private repos for sensitive areas (sales, management), each with its own access.
 
 ## 5. Skills: recipes the AI can repeat
-A skill is a Markdown file in `.claude/skills/<name>/SKILL.md` that describes how to do a task step by step. This brain ships with one, `meeting-to-brain`. Once a task works, say: *"Turn what we just did into a skill."*
+A skill is a Markdown file in `.claude/skills/<name>/SKILL.md` that describes how to do a task step by step. This brain ships with one, [`meeting-to-brain`](../brain/.claude/skills/meeting-to-brain/SKILL.md). Once a task works, say: *"Turn what we just did into a skill."*
 
-⬅️ [08 · Web apps](08-web-apps-and-artifacts.md) · 🏠 [Back to start](../README.md)
+⬅️ [03 · The Claude app](03-claude-app-and-claude-code.md) · ➡️ [05 · Meetings and voice notes](05-meetings-and-voice-notes.md)

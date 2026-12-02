@@ -19,13 +19,13 @@ You don't need to know how to code. This repo is designed so you open it with Cl
 
 To take work off your plate just by talking normally. Real examples from people who don't code:
 
-- 📅 *"Tell me who on my team attended at least 75% of this quarter's classes."*
-- 🎓 *"Make me a table of every training course this year: person, course, date and hours, so I can send it to the accountant."*
+- 📅 *"Tell me who on my team attended at least 75% of this quarter's training sessions."*
+- 🎓 *"Make me an Excel with every training course this year: person, course, date and hours, for the accountant."*
 - 🤝 *"Who haven't I had a follow-up meeting with this month? Find me some slots."*
-- 📄 *"Rank these CVs against the job requirements and tell me why."*
-- 🧠 *"Remember what we discussed with client X? Pick it up again, I have new feedback."*
+- 📄 *"Rank these CVs against the job offer and tell me why."*
+- 🧠 *"Remember what we discussed with the bakery client? Pick it up, I have new feedback."*
 
-**You don't have to open or review your brain.** Claude reads and updates it for you; you just talk to it. Websites, servers and apps are an optional extra for those who want to go further.
+**You don't have to open or review your brain.** Claude reads and updates it for you; you just talk.
 
 ---
 
@@ -33,10 +33,50 @@ To take work off your plate just by talking normally. Real examples from people 
 
 1. **Install Claude** on your computer: <https://claude.ai/download>. You need a paid plan (Pro or higher) to use Claude Code.
 2. **Download this repo.** Green **Code → Download ZIP** button, then unzip it. (If you already use Git: `git clone` this repo.)
-3. **Open the folder with Claude Code** (or Codex: it reads `AGENTS.md`, which is the same file). In the Claude app, go to the *Code* tab and choose the folder you just downloaded.
+3. **Open the folder with Claude Code.** In the Claude app, go to the **Code** tab and choose the folder you just unzipped. (Codex works too: it reads `AGENTS.md`, which is the same file.)
 4. **Type:** `Hi, I want to start the workshop. Guide me.`
-   Claude will read [`CLAUDE.md`](CLAUDE.md) and know what to do.
-5. **Do [exercise 1](exercises/01-introduce-yourself.md):** Claude interviews you and writes your first brain file.
+   Claude reads [`CLAUDE.md`](CLAUDE.md) and becomes your teacher.
+5. **Do [exercise 1](base/exercises/01-introduce-yourself.md):** Claude interviews you and writes your first brain file.
+
+---
+
+## Two tracks
+
+| | Track 1 · Base | Track 2 · Superpowers |
+|---|---|---|
+| **For** | Everyone | Whoever wants more independence |
+| **Code** | None | None by you; Claude does the technical part |
+| **When** | Class 1 | Class 2 and beyond, optional |
+| **You leave with** | A brain that knows you, and boring tasks turned into one sentence | Your brain backed up, your own apps running 24/7, on your phone |
+| **Start** | [base/README.md](base/README.md) | [superpowers/README.md](superpowers/README.md) |
+
+### Track 1 · Base 🧱
+
+| Sheet | In one sentence |
+|---|---|
+| [01 · Context and brain](base/01-context-and-brain.md) | Files that tell the AI who you are and how you work |
+| [02 · Markdown](base/02-markdown.md) | Plain text with `#` for headings and `-` for lists |
+| [03 · The Claude app and Claude Code](base/03-claude-app-and-claude-code.md) | Claude working inside a folder on your computer |
+| [04 · How a brain is organised](base/04-how-a-brain-is-organised.md) | Signposts, a private folder and recipes ("skills") |
+| [05 · Meetings and voice notes](base/05-meetings-and-voice-notes.md) | What's said becomes text, and enters the brain |
+| [06 · Automate a boring task](base/06-automate-a-boring-task.md) | Data + rule + result, saved as a recipe |
+| [07 · Recruiting with AI](base/07-recruiting-with-ai.md) | Screen CVs and find candidates; you decide and send |
+
+Exercises: [1 Introduce yourself](base/exercises/01-introduce-yourself.md) · [2 With and without a brain](base/exercises/02-with-and-without-brain.md) · [3 From audio to brain](base/exercises/03-audio-to-brain.md) · [4 Get rid of a boring task](base/exercises/04-automate-a-boring-task.md) · [5 Screen CVs](base/exercises/05-screen-cvs.md) · [6 LinkedIn candidates](base/exercises/06-linkedin-candidates.md) · [7 Your project as a company](base/exercises/07-your-project-as-a-company.md) · [8 Weekly digest](base/exercises/08-weekly-sources-digest.md) · [9 AI radar](base/exercises/09-ai-radar.md)
+
+### Track 2 · Superpowers ⚡
+
+| Tutorial | In one sentence |
+|---|---|
+| [01 · Claude Code and permissions](superpowers/01-claude-code-permissions.md) | Decide what Claude can do alone and what it must ask |
+| [02 · GitHub: main, pull, push](superpowers/02-github.md) | Your brain in a private repo, with history |
+| [03 · API tokens and `.env`](superpowers/03-api-tokens-and-env.md) | Keys that let Claude use other services, kept safe |
+| [04 · Hetzner](superpowers/04-hetzner-server.md) | Rent a server; Claude sets it up |
+| [05 · Tailscale](superpowers/05-tailscale.md) | A private network: only your devices get in |
+| [06 · Cloudflare](superpowers/06-cloudflare-domain-and-tunnel.md) | Your own domain, DNS and a tunnel to the world |
+| [07 · Claude Artifacts](superpowers/07-claude-artifacts.md) | Instant mini apps, shareable inside your organization |
+| [08 · A web app on your iPhone](superpowers/08-web-app-on-your-iphone.md) | A tool or a blog with its own icon on your phone |
+| [09 · Challenge](superpowers/09-challenge-make-it-an-app.md) | Turn one of your tasks into an app you use daily |
 
 ---
 
@@ -47,58 +87,23 @@ ai-brain-workshop/
 ├── README.md        ← you are here
 ├── CLAUDE.md        ← instructions that turn Claude into your teacher
 ├── AGENTS.md        ← link to CLAUDE.md, so Codex reads the same
+├── .env.example     ← template for your keys (Track 2)
 ├── brain/           ← YOUR brain: an empty template to fill in
 │   ├── CLAUDE.md    ← the brain's map and rules (+ AGENTS.md link)
-│   ├── about-me.md
-│   ├── my-work.md
-│   ├── sources.md
-│   ├── projects/
-│   ├── clients/     ← each client folder has its own CLAUDE.md
-│   ├── meetings/
+│   ├── about-me.md, my-work.md, sources.md
+│   ├── projects/, clients/, meetings/
 │   ├── personal/    ← private, never uploaded
 │   └── .claude/skills/meeting-to-brain/
-├── guides/          ← the Lego pieces, explained with drawings
-├── exercises/       ← exercises from easy to hard, with ready-to-paste prompts
+├── base/            ← Track 1: sheets, exercises and worked examples
+├── superpowers/     ← Track 2: step-by-step tutorials
 └── demo/            ← the "from audio to brain" demo
 ```
 
-## The Lego pieces 🧱
+## Three rules
 
-Each piece on a short sheet, with a drawing and an everyday comparison. That's all you need to get started.
-
-| Piece | In one sentence | Sheet |
-|---|---|---|
-| Context / brain | Files that tell the AI who you are and how you work | [01](guides/01-context-and-brain.md) |
-| How a brain is organised | CLAUDE.md signposts, AGENTS.md links, private folder, skills | [09](guides/09-how-a-brain-is-organised.md) |
-| Markdown | Plain text with `#` for headings and `-` for lists | [02](guides/02-markdown.md) |
-| Claude and Claude Code | AI working inside a folder on your computer | [03](guides/03-claude-code.md) |
-| GitHub: main, pull, push | A folder with history, saved in the cloud | [04](guides/04-github.md) |
-| API tokens and `.env` | Keys that let one app talk to another, and where to keep them | [05](guides/05-api-tokens-and-env.md) |
-| Meeting transcripts | Turning what's said into text so it enters the brain | [06](guides/06-meeting-transcripts.md) |
-| *(Optional)* Hetzner, Cloudflare, Tailscale | Your own computer on the internet, with a domain and a key | [07](guides/07-servers-and-domains.md) |
-| *(Optional)* Web apps and Artifacts | Your own apps, on your phone or shared | [08](guides/08-web-apps-and-artifacts.md) |
-
-## Exercises
-
-| # | Exercise | Level |
-|---|---|---|
-| 1 | [Introduce yourself to the AI](exercises/01-introduce-yourself.md) | 🟢 |
-| 2 | [Same question, with and without a brain](exercises/02-with-and-without-brain.md) | 🟢 |
-| 3 | [Your first repo (private)](exercises/03-your-first-repo.md) | 🟡 |
-| 4 | [From audio to brain](exercises/04-audio-to-brain.md) | 🟡 |
-| 5 | [Get rid of a boring task](exercises/05-automate-a-boring-task.md) | 🟢 |
-| 6 | [Your project as a company](exercises/06-your-project-as-a-company.md) | 🟡 |
-| 7 | [Weekly digest of your sources](exercises/07-weekly-sources-digest.md) | 🟡 |
-| 8 | [AI radar for your field](exercises/08-ai-radar.md) | 🟠 |
-| 9 | [Challenge: turn it into an app](exercises/09-challenge-make-it-an-app.md) | 🔴 |
-
-## One important rule: the brain is written in English 🇬🇧
-
-You don't read the brain files, the AI does, and it's trained mostly in English. **You can talk to it in your language; it writes and saves in English.**
-
-## And another rule: never upload secrets 🔐
-
-Passwords, API tokens and private data do **not** go in the brain if you're going to share it. They go in a `.env` file, which this repo already protects. Read [sheet 05](guides/05-api-tokens-and-env.md).
+1. **The brain is written in English.** You don't read the brain files, the AI does. Talk to it in your language; it writes and saves in English.
+2. **Never upload secrets.** Passwords and API tokens go in a `.env` file, which this repo already protects ([Track 2, tutorial 03](superpowers/03-api-tokens-and-env.md)). Data about other people (team, candidates, clients) stays in `brain/personal/` or off the brain.
+3. **Claude prepares, you send.** Emails, messages and invitations are always drafts you review first.
 
 ---
 

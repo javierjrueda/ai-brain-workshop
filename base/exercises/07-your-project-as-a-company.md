@@ -1,4 +1,4 @@
-# Exercise 6 · Your project as a company 🟡
+# Exercise 7 · Your project as a company 🟡
 
 **Goal:** treat a project of yours (personal, freelance or at work) as if it were a small company with its own brain, and use Claude as a partner.
 
@@ -26,3 +26,6 @@ most important things I should do this week, and why?
 ## ✅ You've got it if…
 - You have a filled-in project folder.
 - Claude gives you a plan that makes sense for **your** project.
+
+
+🏠 [Track 1](../README.md)

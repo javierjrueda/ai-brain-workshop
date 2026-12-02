@@ -17,7 +17,7 @@ sequenceDiagram
     Claude->>You: ✅ answer with your context
 ```
 
-To try it yourself, follow [exercise 4](../exercises/04-audio-to-brain.md). If you don't have a voice note at hand, use [`sample-voice-note.md`](sample-voice-note.md), a made-up transcript.
+To try it yourself, follow [exercise 3](../base/exercises/03-audio-to-brain.md). If you don't have a voice note at hand, use [`sample-voice-note.md`](sample-voice-note.md), a made-up transcript.
 
 ## Local transcription (optional, for the curious)
 [`transcribe.py`](transcribe.py) transcribes an audio file on your own computer, without uploading it anywhere, using the Parakeet model. You don't need to understand it: ask Claude Code *"Help me run demo/transcribe.py on my voice note"* and it will install what's needed.

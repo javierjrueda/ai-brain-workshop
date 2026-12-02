@@ -5,7 +5,7 @@
 **Time:** 10 minutes.
 
 ## Steps
-1. Open this repo with Claude Code (see [guide 03](../guides/03-claude-code.md)).
+1. Open this repo with Claude Code (see [sheet 03](../03-claude-app-and-claude-code.md)).
 2. Copy and paste this prompt:
 
 ```
@@ -22,3 +22,6 @@ in English following the template and show me the result.
 - When you read it, you think: "yes, that's me".
 
 **Extra:** repeat with `brain/my-work.md`.
+
+
+🏠 [Track 1](../README.md)

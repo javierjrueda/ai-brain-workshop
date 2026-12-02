@@ -32,4 +32,4 @@
 
 > 💡 You don't have to write Markdown by hand. Ask Claude to do it. You only need to recognise it.
 
-⬅️ [01 · Context](01-context-and-brain.md) · ➡️ [03 · Claude Code](03-claude-code.md)
+⬅️ [01 · Context](01-context-and-brain.md) · ➡️ [03 · The Claude app and Claude Code](03-claude-app-and-claude-code.md)

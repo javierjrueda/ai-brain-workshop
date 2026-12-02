@@ -1,4 +1,4 @@
-# Exercise 7 · Weekly digest of your sources 🟡
+# Exercise 8 · Weekly digest of your sources 🟡
 
 **Goal:** list what you follow (newsletters, websites, people) and have Claude give you a summary of what's new.
 
@@ -27,4 +27,7 @@ summary written for me: what happened and why it matters to me.
 - `sources.md` has at least 5 sources.
 - The digest talks about things you actually care about.
 
-**Next level:** make it run by itself every Monday (scheduled tasks). Ask Claude how.
+**Next level:** make it run by itself every Monday. Ask Claude: *"Can you run this digest automatically every Monday morning? Explain the options."*
+
+
+🏠 [Track 1](../README.md)
