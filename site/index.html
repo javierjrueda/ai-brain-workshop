@@ -64,13 +64,13 @@
     <header><h2>Hoy, en <em>90 minutos</em></h2></header>
     <ol class="agenda">
       <li><a href="#idea"><span class="eyebrow">01</span><span><strong>La idea</strong><small>Contexto, cerebro y Markdown</small></span></a></li>
-      <li><a href="#por-dentro"><span class="eyebrow">02</span><span><strong>Cómo funciona por dentro</strong><small>Modelo, API, MCP y agentes</small></span></a></li>
+      <li><a href="#por-dentro"><span class="eyebrow">02</span><span><strong>Cómo funciona por dentro</strong><small>API, MCP, agentes y Claude Code</small></span></a></li>
       <li><a href="#marta"><span class="eyebrow">03</span><span><strong>Casos reales</strong><small>Sin una línea de código</small></span></a></li>
       <li><a href="#instalar"><span class="eyebrow">04</span><span><strong>Instala Claude</strong><small>Y abre una carpeta</small></span></a></li>
       <li><a href="#el-cerebro"><span class="eyebrow">05</span><span><strong>Cómo se ordena el cerebro</strong><small>Carpetas, ideas y reglas</small></span></a></li>
       <li><a href="#github"><span class="eyebrow">06</span><span><strong>GitHub sin miedo</strong><small>main, pull y push</small></span></a></li>
       <li><a href="#audio"><span class="eyebrow">07</span><span><strong>Del audio al cerebro</strong><small>Demo en directo</small></span></a></li>
-      <li><a href="#superpoderes"><span class="eyebrow">08</span><span><strong>Superpoderes</strong><small>Para quien quiera ir más allá</small></span></a></li>
+      <li><a href="#superpoderes"><span class="eyebrow">08</span><span><strong>Superpoderes</strong><small>Servidor, dominio y apps propias</small></span></a></li>
       <li><a href="#ejercicios"><span class="eyebrow">09</span><span><strong>Ejercicios</strong><small>Para seguir en casa</small></span></a></li>
       <li><a href="#recursos"><span class="eyebrow">10</span><span><strong>Recursos y preguntas</strong><small>Para seguir aprendiendo</small></span></a></li>
     </ol>
@@ -191,41 +191,28 @@
   </div>
 </section>
 
-<section class="slide" id="piezas" data-title="Piezas de Lego">
-  <div class="slide-head"><span class="eyebrow">01 · La idea</span><span class="eyebrow">Lo que te llevas</span></div>
+<section class="slide" id="piezas" data-title="Las piezas de tu cerebro">
+  <div class="slide-head"><span class="eyebrow">01 · La idea</span><span class="eyebrow">Lo que vamos a montar</span></div>
   <div class="slide-body">
     <header>
-      <h2>Te llevas <em>piezas de Lego</em></h2>
-      <p class="lead">Cada pieza funciona sola y encaja con las demás cuando la necesites. No hace falta montarlo todo hoy.</p>
+      <h2>Las piezas de <em>tu cerebro</em></h2>
+      <p class="lead">Todas están en el repositorio de GitHub al que os damos acceso, cada una con su guía. Hoy vemos hasta donde dé tiempo.</p>
     </header>
-    <div>
-      <div class="track">
-        <div class="track-head"><strong>Pista 1 · Base</strong><span class="eyebrow">Sin código · hoy</span></div>
-        <ul class="bricks">
-          <li><a class="brick brick--solid" href="../base/00-how-ai-works.md">Cómo funciona<small>guía 00</small></a></li>
-          <li><a class="brick brick--key" href="../base/01-context-and-brain.md">Tu cerebro<small>guía 01</small></a></li>
-          <li><a class="brick brick--solid" href="../base/02-markdown.md">Markdown<small>guía 02</small></a></li>
-          <li><a class="brick brick--solid" href="../base/03-claude-app-and-claude-code.md">La app de Claude<small>guía 03</small></a></li>
-          <li><a class="brick brick--solid" href="../base/04-how-a-brain-is-organised.md">Cómo se ordena<small>guía 04</small></a></li>
-          <li><a class="brick brick--solid" href="../base/05-meetings-and-voice-notes.md">Reuniones al cerebro<small>guía 05</small></a></li>
-          <li><a class="brick brick--solid" href="../base/06-automate-a-boring-task.md">Tareas aburridas<small>guía 06</small></a></li>
-          <li><a class="brick brick--solid" href="../base/07-recruiting-with-ai.md">CVs y LinkedIn<small>guía 07</small></a></li>
-        </ul>
-      </div>
-      <div class="track">
-        <div class="track-head"><strong>Pista 2 · Superpoderes</strong><span class="eyebrow">Opcional · otro día</span></div>
-        <ul class="bricks">
-          <li><a class="brick" href="../superpowers/01-claude-code-permissions.md">Permisos<small>01</small></a></li>
-          <li><a class="brick" href="../superpowers/02-github.md">GitHub<small>02</small></a></li>
-          <li><a class="brick" href="../superpowers/03-api-tokens-and-env.md">Tokens y .env<small>03</small></a></li>
-          <li><a class="brick" href="../superpowers/04-hetzner-server.md">Servidor<small>04 · Hetzner</small></a></li>
-          <li><a class="brick" href="../superpowers/05-tailscale.md">Red privada<small>05 · Tailscale</small></a></li>
-          <li><a class="brick" href="../superpowers/06-cloudflare-domain-and-tunnel.md">Dominio<small>06 · Cloudflare</small></a></li>
-          <li><a class="brick" href="../superpowers/07-claude-artifacts.md">Artifacts<small>07</small></a></li>
-          <li><a class="brick" href="../superpowers/08-web-app-on-your-iphone.md">App en el iPhone<small>08</small></a></li>
-        </ul>
-      </div>
-    </div>
+    <ul class="bricks">
+      <li><a class="brick brick--solid" href="../base/03-claude-app-and-claude-code.md">La app de Claude<small>chat, Cowork y Code</small></a></li>
+      <li><a class="brick brick--solid" href="../base/02-markdown.md">Markdown<small>guía 02</small></a></li>
+      <li><a class="brick brick--key" href="../base/04-how-a-brain-is-organised.md">Tu cerebro<small>carpetas y CLAUDE.md</small></a></li>
+      <li><a class="brick brick--solid" href="../base/05-meetings-and-voice-notes.md">Transcripción<small>reuniones y notas de voz</small></a></li>
+      <li><a class="brick brick--solid" href="../base/00-how-ai-works.md">Conectores y MCP<small>guía 00</small></a></li>
+      <li><a class="brick brick--solid" href="../superpowers/01-claude-code-permissions.md">Permisos<small>Claude Code</small></a></li>
+      <li><a class="brick brick--solid" href="../superpowers/03-api-tokens-and-env.md">Tokens y .env<small>llaves y secretos</small></a></li>
+      <li><a class="brick brick--solid" href="../superpowers/02-github.md">GitHub<small>copia y versiones</small></a></li>
+      <li><a class="brick brick--solid" href="../superpowers/04-hetzner-server.md">Servidor<small>Hetzner</small></a></li>
+      <li><a class="brick brick--solid" href="../superpowers/05-tailscale.md">Red privada<small>Tailscale</small></a></li>
+      <li><a class="brick brick--solid" href="../superpowers/06-cloudflare-domain-and-tunnel.md">Dominio<small>Cloudflare</small></a></li>
+      <li><a class="brick brick--solid" href="../superpowers/07-claude-artifacts.md">Artifacts<small>páginas al momento</small></a></li>
+      <li><a class="brick brick--solid" href="../superpowers/08-web-app-on-your-iphone.md">App en el iPhone<small>una web con icono</small></a></li>
+    </ul>
   </div>
 </section>
 
@@ -236,7 +223,7 @@
     <div class="cols cols-7-5 align-center">
       <header>
         <h2>Cómo funciona <em>por dentro</em></h2>
-        <p class="lead">Cinco palabras que vas a oír a todas horas: modelo, API, herramientas, MCP y agente. Sin tecnicismos y con una comparación para cada una.</p>
+        <p class="lead">Las palabras que vas a oír a todas horas: modelo, API, MCP, agente y Claude Code. Qué es cada una y dónde encaja.</p>
       </header>
       <figure class="art"><img src="assets/img/anatomia.jpg" alt="Grabado anatómico de una cabeza y un torso, en blanco sobre negro" width="570" height="801" loading="lazy"></figure>
     </div>
@@ -244,120 +231,213 @@
   </div>
 </section>
 
-<section class="slide" id="mapa-ia" data-title="De tu mensaje a tus archivos">
+<section class="slide" id="mapa-ia" data-title="Dónde vive cada pieza">
   <div class="slide-head"><span class="eyebrow">02 · Cómo funciona por dentro</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
     <header>
-      <h2>De tu mensaje <em>a tus archivos</em></h2>
-      <p class="lead">La app es la ventana. El modelo piensa. Las herramientas son las manos.</p>
+      <h2>Dónde vive <em>cada pieza</em></h2>
+      <p class="lead lead--wide">La app junta tu mensaje y tu cerebro y se los da al modelo, que está en un servidor. El modelo usa tus herramientas y lo que encuentra vuelve a él.</p>
     </header>
-    <div class="fig-wrap" style="--ar: 3.16">
-      <svg class="fig fig-wide" viewBox="0 0 1200 380" role="img" aria-label="Tú escribes en la app de Claude. La app habla con el modelo a través de la API. El modelo pide usar herramientas, integradas o por MCP, que tocan tus archivos y tus apps. Los resultados vuelven al modelo.">
-        <use href="#i-person" x="55" y="60" width="110" height="110"/>
-        <text class="lbl" x="110" y="215" text-anchor="middle">Tú</text>
-        <text class="cap" x="110" y="245" text-anchor="middle">escribes o hablas</text>
+    <div class="fig-wrap fig-wrap--full" style="--ar: 3.66">
+      <svg class="fig fig-wide" viewBox="0 0 1500 410" role="img" aria-label="Tú escribes en la app de Claude, en tu ordenador. La app junta tu mensaje con tu cerebro, el contexto en archivos .md, y el modelo lo lee en un servidor. El modelo usa herramientas en internet, como Gmail, Drive, Excel o Instagram, por MCP o API, y los resultados vuelven al modelo.">
+        <!-- Where each part lives -->
+        <path class="ink" style="opacity:.5" d="M20 62 V52 H860 V62"/>
+        <text class="cap" x="440" y="36" text-anchor="middle" style="letter-spacing:0.12em">EN TU ORDENADOR</text>
+        <path class="ink" style="opacity:.5" d="M920 62 V52 H1160 V62"/>
+        <text class="cap" x="1040" y="36" text-anchor="middle" style="letter-spacing:0.12em">EN UN SERVIDOR</text>
+        <path class="ink" style="opacity:.5" d="M1220 62 V52 H1460 V62"/>
+        <text class="cap" x="1340" y="36" text-anchor="middle" style="letter-spacing:0.12em">EN INTERNET</text>
 
-        <use href="#i-bubble" x="300" y="60" width="110" height="110"/>
-        <text class="lbl" x="355" y="215" text-anchor="middle">App de Claude</text>
-        <text class="cap" x="355" y="245" text-anchor="middle">chat, Cowork, Code</text>
+        <use href="#i-person" x="85" y="85" width="110" height="110"/>
+        <text class="lbl" x="140" y="245" text-anchor="middle">Tú</text>
+        <text class="cap" x="140" y="275" text-anchor="middle">escribes o hablas</text>
 
-        <rect class="lime" x="540" y="55" width="120" height="120" rx="3"/>
-        <use href="#i-spark" x="545" y="60" width="110" height="110"/>
-        <text class="lbl" x="600" y="215" text-anchor="middle">Modelo</text>
-        <text class="cap" x="600" y="245" text-anchor="middle">el LLM: piensa</text>
+        <use href="#i-bubble" x="385" y="85" width="110" height="110"/>
+        <text class="lbl" x="440" y="245" text-anchor="middle">App de Claude</text>
+        <text class="cap" x="440" y="275" text-anchor="middle">chat, Cowork, Code</text>
 
-        <use href="#i-plug" x="790" y="60" width="110" height="110"/>
-        <text class="lbl" x="845" y="215" text-anchor="middle">Herramientas</text>
-        <text class="cap" x="845" y="245" text-anchor="middle">integradas o MCP</text>
+        <rect class="lime" x="680" y="80" width="120" height="120" rx="3"/>
+        <use href="#i-folder" x="685" y="85" width="110" height="110"/>
+        <text class="lbl" x="740" y="245" text-anchor="middle">Tu cerebro</text>
+        <text class="cap" x="740" y="275" text-anchor="middle">contexto en .md</text>
 
-        <use href="#i-folder" x="1035" y="60" width="110" height="110"/>
-        <text class="lbl" x="1090" y="215" text-anchor="middle">Tus archivos</text>
-        <text class="cap" x="1090" y="245" text-anchor="middle">y tus apps</text>
+        <use href="#i-spark" x="985" y="85" width="110" height="110"/>
+        <text class="lbl" x="1040" y="245" text-anchor="middle">Modelo</text>
+        <text class="cap" x="1040" y="275" text-anchor="middle">piensa</text>
 
-        <line class="ink" x1="175" y1="115" x2="290" y2="115" marker-end="url(#ah)"/>
-        <line class="ink" x1="420" y1="115" x2="530" y2="115" marker-end="url(#ah)"/>
-        <text class="big" x="475" y="98" text-anchor="middle" style="font-size:38px">API</text>
-        <line class="ink" x1="670" y1="115" x2="780" y2="115" marker-end="url(#ah)"/>
-        <line class="ink" x1="910" y1="115" x2="1025" y2="115" marker-end="url(#ah)"/>
+        <use href="#i-plug" x="1285" y="85" width="110" height="110"/>
+        <text class="lbl" x="1340" y="245" text-anchor="middle">Herramientas</text>
+        <text class="cap" x="1340" y="275" text-anchor="middle">Gmail, Drive, Excel</text>
+        <text class="cap" x="1340" y="299" text-anchor="middle">Instagram… por MCP o API</text>
 
-        <path class="ink dash brand" d="M1090 275 V320 H600 V285" marker-end="url(#ah)"/>
-        <text class="cap" x="845" y="350" text-anchor="middle" style="fill:var(--brand)">los resultados vuelven al modelo</text>
+        <line class="ink" x1="205" y1="140" x2="375" y2="140" marker-end="url(#ah)"/>
+        <line class="ink" x1="505" y1="140" x2="670" y2="140" marker-end="url(#ah)"/>
+        <line class="ink" x1="810" y1="140" x2="975" y2="140" marker-end="url(#ah)"/>
+        <text class="big" x="892" y="124" text-anchor="middle" style="font-size:30px">lo lee</text>
+        <line class="ink" x1="1105" y1="140" x2="1275" y2="140" marker-end="url(#ah)"/>
+
+        <path class="ink dash brand" d="M1340 314 V350 H1040 V292" marker-end="url(#ah)"/>
+        <text class="cap" x="1190" y="386" text-anchor="middle" style="fill:var(--brand)">los resultados vuelven al modelo</text>
       </svg>
-      <svg class="fig fig-tall" viewBox="0 0 400 820" role="img" aria-label="Tú escribes en la app de Claude. La app habla con el modelo a través de la API. El modelo pide usar herramientas, integradas o por MCP, que tocan tus archivos y tus apps. Los resultados vuelven al modelo.">
-        <use href="#i-person" x="30" y="10" width="90" height="90"/>
-        <text class="lbl" x="145" y="52" style="font-size:24px">Tú</text>
-        <text class="cap" x="145" y="78">escribes o hablas</text>
+      <svg class="fig fig-tall" viewBox="0 0 400 850" role="img" aria-label="Tú escribes en la app de Claude, en tu ordenador. La app junta tu mensaje con tu cerebro, el contexto en archivos .md, y el modelo lo lee en un servidor. El modelo usa herramientas en internet, como Gmail, Drive, Excel o Instagram, por MCP o API, y los resultados vuelven al modelo.">
+        <!-- Where each part lives: small caps headings with a rule -->
+        <text class="cap" x="140" y="24" style="letter-spacing:0.12em">EN TU ORDENADOR</text>
+        <line class="ink" style="opacity:.5" x1="328" y1="19" x2="384" y2="19"/>
 
-        <use href="#i-bubble" x="30" y="175" width="90" height="90"/>
-        <text class="lbl" x="145" y="217" style="font-size:24px">App de Claude</text>
-        <text class="cap" x="145" y="243">chat, Cowork, Code</text>
+        <use href="#i-person" x="40" y="44" width="80" height="80"/>
+        <text class="lbl" x="140" y="80" style="font-size:24px">Tú</text>
+        <text class="cap" x="140" y="106">escribes o hablas</text>
 
-        <rect class="lime" x="25" y="335" width="100" height="100" rx="3"/>
-        <use href="#i-spark" x="30" y="340" width="90" height="90"/>
-        <text class="lbl" x="145" y="382" style="font-size:24px">Modelo</text>
-        <text class="cap" x="145" y="408">el LLM: piensa</text>
+        <use href="#i-bubble" x="40" y="184" width="80" height="80"/>
+        <text class="lbl" x="140" y="220" style="font-size:24px">App de Claude</text>
+        <text class="cap" x="140" y="246">chat, Cowork, Code</text>
 
-        <use href="#i-plug" x="30" y="505" width="90" height="90"/>
-        <text class="lbl" x="145" y="547" style="font-size:24px">Herramientas</text>
-        <text class="cap" x="145" y="573">integradas o MCP</text>
+        <rect class="lime" x="35" y="319" width="90" height="90" rx="3"/>
+        <use href="#i-folder" x="40" y="324" width="80" height="80"/>
+        <text class="lbl" x="140" y="360" style="font-size:24px">Tu cerebro</text>
+        <text class="cap" x="140" y="386">contexto en .md</text>
 
-        <use href="#i-folder" x="30" y="670" width="90" height="90"/>
-        <text class="lbl" x="145" y="712" style="font-size:24px">Tus archivos</text>
-        <text class="cap" x="145" y="738">y tus apps</text>
+        <text class="cap" x="140" y="486" style="letter-spacing:0.12em">EN UN SERVIDOR</text>
+        <line class="ink" style="opacity:.5" x1="316" y1="481" x2="384" y2="481"/>
 
-        <line class="ink" x1="75" y1="108" x2="75" y2="168" marker-end="url(#ah)"/>
-        <line class="ink" x1="75" y1="273" x2="75" y2="328" marker-end="url(#ah)"/>
-        <text class="big" x="100" y="312" style="font-size:30px">API</text>
-        <line class="ink" x1="75" y1="443" x2="75" y2="498" marker-end="url(#ah)"/>
-        <line class="ink" x1="75" y1="603" x2="75" y2="663" marker-end="url(#ah)"/>
-        <path class="ink dash brand" d="M330 715 H385 V385 H325" marker-end="url(#ah)"/>
-        <text class="cap" x="360" y="790" text-anchor="end" style="fill:var(--brand)">los resultados vuelven</text>
+        <use href="#i-spark" x="40" y="510" width="80" height="80"/>
+        <text class="lbl" x="140" y="546" style="font-size:24px">Modelo</text>
+        <text class="cap" x="140" y="572">piensa</text>
+
+        <text class="cap" x="140" y="650" style="letter-spacing:0.12em">EN INTERNET</text>
+        <line class="ink" style="opacity:.5" x1="282" y1="645" x2="384" y2="645"/>
+
+        <use href="#i-plug" x="40" y="690" width="80" height="80"/>
+        <text class="lbl" x="140" y="726" style="font-size:24px">Herramientas</text>
+        <text class="cap" x="140" y="752">Gmail, Drive, Excel</text>
+        <text class="cap" x="140" y="774">Instagram… por MCP o API</text>
+
+        <line class="ink" x1="80" y1="132" x2="80" y2="176" marker-end="url(#ah)"/>
+        <line class="ink" x1="80" y1="272" x2="80" y2="312" marker-end="url(#ah)"/>
+        <line class="ink" x1="80" y1="417" x2="80" y2="502" marker-end="url(#ah)"/>
+        <text class="big" x="94" y="452" style="font-size:26px">lo lee</text>
+        <line class="ink" x1="80" y1="598" x2="80" y2="682" marker-end="url(#ah)"/>
+
+        <path class="ink dash brand" d="M80 780 V802 H16 V550 H38" marker-end="url(#ah)"/>
+        <text class="cap" x="16" y="834" style="fill:var(--brand)">los resultados vuelven al modelo</text>
       </svg>
     </div>
-    <p class="more"><span>Claude, GPT y Gemini son familias de modelos. La app de Claude es una de las ventanas para hablar con ellos.</span></p>
+    <p class="more"><span>Claude, GPT y Gemini son familias de modelos. A veces se equivocan con total seguridad, así que revisa lo importante.</span></p>
   </div>
 </section>
 
-<section class="slide" id="modelo-y-api" data-title="El modelo y la API">
+<section class="slide" id="api" data-title="Qué es una API">
   <div class="slide-head"><span class="eyebrow">02 · Cómo funciona por dentro</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
-    <h2>El modelo y <em>la API</em></h2>
+    <header>
+      <h2>Qué es <em>una API</em></h2>
+      <p class="lead">La forma en que un programa le pide cosas a otro por internet. Gmail, Drive o Instagram tienen la suya.</p>
+    </header>
     <div class="cols cols-2">
-      <div class="cell"><span class="eyebrow">Modelo · LLM</span><h3>Un compañero nuevo que lo ha leído todo</h3><p>Un programa entrenado con muchísimo texto que predice las palabras siguientes. Con eso le basta para escribir, resumir, razonar y programar. No se acuerda de ti: para eso está el cerebro.</p></div>
-      <div class="cell"><span class="eyebrow">API</span><h3>La puerta de atrás del restaurante</h3><p>En el comedor, que es la app, hablas tú. Por la puerta de atrás entran otros programas, sin la app. Se paga por uso y hace falta una llave: un token.</p></div>
+      <div class="md-pane"><span class="eyebrow">Tu programa pide</span>
+<pre><b>GET</b> /correos?de=cliente&amp;desde=lunes
+<b>Authorization:</b> Bearer ••••••••</pre>
+      </div>
+      <div class="md-pane"><span class="eyebrow">El servicio responde</span>
+<pre><b>200 OK</b>
+[{ "asunto": "10 piezas más",
+   "fecha": "2026-12-02" }]</pre>
+      </div>
     </div>
-    <p class="lead">Ojo: a veces se equivoca con total seguridad. Pide fuentes y <mark>revisa lo importante</mark>.</p>
+    <div class="cols cols-3">
+      <div class="cell"><span class="eyebrow">Endpoints</span><h3>Una dirección para cada cosa</h3><p>Leer correos, enviar uno, borrar otro. Cada acción tiene su dirección.</p></div>
+      <div class="cell"><span class="eyebrow">Documentación</span><h3>Las reglas del juego</h3><p>Dice qué puedes pedir y en qué formato. Si no lo cumples al pie de la letra, devuelve un error.</p></div>
+      <div class="cell"><span class="eyebrow">Token</span><h3>Una llave para entrar</h3><p>Identifica quién pide. Muchas API cobran por uso.</p></div>
+    </div>
   </div>
 </section>
 
-<section class="slide" id="herramientas-y-mcp" data-title="Herramientas y MCP">
+<section class="slide" id="mcp" data-title="Qué es un MCP">
   <div class="slide-head"><span class="eyebrow">02 · Cómo funciona por dentro</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
-    <h2>Herramientas <em>y MCP</em></h2>
-    <div class="cols cols-2">
-      <div class="cell"><span class="eyebrow">Herramientas</span><h3>Las manos del modelo</h3><p>Solo, el modelo únicamente escribe texto. Las herramientas le dejan actuar: buscar en la web, leer un archivo, mirar tu calendario. La app las usa cuando el modelo lo pide y tú lo permites.</p></div>
-      <div class="cell is-key"><span class="eyebrow">MCP</span><h3>Un enchufe estándar, como el USB-C</h3><p>Cada servidor MCP es una caja de herramientas: una para el correo, otra para Blender, otra para tu CRM. Los conectores de la app de Claude son MCP. Por eso MCP es una herramienta más.</p></div>
+    <header>
+      <h2>Qué es <em>un MCP</em></h2>
+      <p class="lead">Un enchufe estándar entre un modelo y un servicio. Le enseña al modelo qué herramientas hay y para qué sirve cada una, y por debajo llama a la API.</p>
+    </header>
+    <div class="cols cols-7-5">
+      <div class="md-pane"><span class="eyebrow">Lo que lee el modelo · servidor MCP de correo</span>
+<pre><b>buscar_correos</b>   Busca por remitente, asunto o fecha.
+<b>crear_borrador</b>   Escribe un borrador. No lo envía.
+<b>leer_adjunto</b>     Abre un adjunto y devuelve el texto.</pre>
+      </div>
+      <div class="versus-mini">
+        <p><span class="eyebrow">API</span>Para programas que ya saben qué pedir y en qué formato.</p>
+        <p class="is-key"><span class="eyebrow">MCP</span>Para un modelo que tiene que entender qué puede hacer. El mismo enchufe vale en Claude, ChatGPT o Cursor.</p>
+      </div>
     </div>
-    <ul class="bricks" aria-label="Ejemplos de servidores MCP">
-      <li><span class="brick">Correo</span></li><li><span class="brick">Calendario</span></li><li><span class="brick">Drive</span></li><li><span class="brick">Blender</span></li><li><span class="brick">Rhino</span></li><li><span class="brick">Tu CRM</span></li>
+    <ul class="bricks" aria-label="Ejemplos de servicios con MCP">
+      <li><span class="brick">Gmail</span></li><li><span class="brick">Google Drive</span></li><li><span class="brick">Microsoft 365</span></li><li><span class="brick">Notion</span></li><li><span class="brick">Figma</span></li><li><span class="brick">Blender</span></li>
     </ul>
+    <p class="more"><span>El MCP explica qué hace cada herramienta. Cómo quieres que se use, con tu criterio y tus reglas, va en tu cerebro o en una skill.</span></p>
   </div>
 </section>
 
-<section class="slide" id="chat-y-agente" data-title="Chat, agente, Cowork y Code">
+<section class="slide" id="chat-y-agente" data-title="Chat, Cowork y Code">
   <div class="slide-head"><span class="eyebrow">02 · Cómo funciona por dentro</span><span class="eyebrow">Pista 1 · Base</span></div>
   <div class="slide-body">
-    <h2>Chat, agente, <em>Cowork y Code</em></h2>
+    <h2>Chat, Cowork <em>y Code</em></h2>
+    <div class="cols cols-3">
+      <div class="cell"><span class="eyebrow">Chat</span><h3>Preguntas y te responde</h3><p>Ve lo que le pegas y lo que traen los conectores. No toca tu ordenador.</p></div>
+      <div class="cell"><span class="eyebrow">Cowork</span><h3>Trabaja en una carpeta</h3><p>Lee y crea documentos, hojas y presentaciones en tu ordenador, sin que veas un comando.</p></div>
+      <div class="cell is-key"><span class="eyebrow">Claude Code</span><h3>Trabaja en todo tu ordenador</h3><p>Lee el cerebro, ejecuta programas y construye cosas. Es el que usamos hoy.</p></div>
+    </div>
+    <p class="more"><a href="https://anthropic.skilljar.com/introduction-to-claude-cowork">Curso gratis · Introducción a Cowork</a><a href="../base/03-claude-app-and-claude-code.md">Guía 03 · La app de Claude y Claude Code</a></p>
+  </div>
+</section>
+
+<section class="slide" id="agente" data-title="Qué es un agente">
+  <div class="slide-head"><span class="eyebrow">02 · Cómo funciona por dentro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <header>
+      <h2>Un agente <em>termina la tarea</em></h2>
+      <p class="lead">Una IA que lleva una tarea de principio a fin: planifica, actúa, comprueba y sigue hasta acabar. Tú revisas al final.</p>
+    </header>
     <div class="cols cols-2 versus">
       <div class="side"><span class="eyebrow">Chat · una pregunta, una respuesta</span><p class="verdict">«Dame una receta con lo que hay en mi nevera.»</p></div>
       <div class="side with"><span class="eyebrow">Agente · un encargo con pasos</span><p class="verdict">«Mira mi calendario, busca a quién no he visto este mes y prepara las invitaciones.»</p></div>
     </div>
-    <div class="cols cols-3">
-      <div class="cell"><span class="eyebrow">Chat</span><h3>Un asesor al teléfono</h3><p>Ve lo que le pegas y lo que traen los conectores.</p></div>
-      <div class="cell"><span class="eyebrow">Cowork</span><h3>Un asistente en tu mesa</h3><p>Trabaja en una carpeta y con tus apps de oficina, sin ver nunca un comando.</p></div>
-      <div class="cell is-key"><span class="eyebrow">Claude Code</span><h3>El mismo asistente, que además construye</h3><p>Lee el cerebro y puede ejecutar programas. Es el que usamos hoy.</p></div>
+    <div>
+      <p class="statement">En 2025 llega <mark>Claude Code</mark> y el modelo empieza a trabajar dentro de tu ordenador.</p>
+      <ul class="bricks" aria-label="Lo que puede hacer Claude Code">
+        <li><span class="brick">Leer todos tus archivos</span></li><li><span class="brick">Hacer listas</span></li><li><span class="brick">Renombrar</span></li><li><span class="brick">Programar</span></li><li><span class="brick">Probar que funciona</span></li><li><span class="brick">Abrir tu navegador</span></li>
+      </ul>
     </div>
-    <p class="more"><span>Un agente planifica, actúa, comprueba y repite hasta terminar. Tú revisas al final.</span><a href="https://anthropic.skilljar.com/introduction-to-claude-cowork">Curso gratis · Introducción a Cowork</a></p>
+  </div>
+</section>
+
+<section class="slide" id="terminal" data-title="Por debajo, la terminal">
+  <div class="slide-head"><span class="eyebrow">02 · Cómo funciona por dentro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <header>
+      <h2>Por debajo, <em>la terminal</em></h2>
+      <p class="lead">Claude Code da órdenes a tu ordenador con comandos, en la pantalla negra de los programadores. La app de Claude pone una cara amable encima y hace lo mismo.</p>
+    </header>
+    <div class="cols cols-7-5">
+      <div class="term"><span class="eyebrow">Terminal · ejemplo</span>
+<pre><span class="t-you">› ¿Cuánto espacio libre me queda?</span>
+<span class="t-tool">⏺ Bash(df -h /)</span>
+<span class="t-out">  Size  Used  Avail  Capacity
+  460G  391G   52G      89%</span>
+Te quedan 52 GB libres. El disco está al 89 %.
+
+<span class="t-you">› Haz una lista de los PDF de Descargas con su fecha</span>
+<span class="t-tool">⏺ Bash(ls -lt ~/Downloads/*.pdf)</span>
+Hay 14 PDF. Te los dejo en <b>pdfs.md</b>, del más nuevo al más viejo.</pre>
+      </div>
+      <div class="demo-list"><span class="eyebrow">Para enseñarlo en directo</span>
+        <ol>
+          <li>«¿Cuánto espacio libre me queda?»</li>
+          <li>«¿Qué es lo que más ocupa en Descargas?»</li>
+          <li>«Haz una lista de los PDF de Descargas con su fecha.»</li>
+          <li>«Renombra las fotos de esta carpeta con la fecha en que se hicieron.»</li>
+        </ol>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -743,11 +823,11 @@ Haz tres cosas:
 
 <!-- ================================================================ 08 Superpoderes -->
 <section class="slide slide--dark" id="superpoderes" data-title="Superpoderes">
-  <div class="slide-head"><span class="eyebrow">08 · Pista 2</span><span class="eyebrow">Opcional</span></div>
+  <div class="slide-head"><span class="eyebrow">08 · Superpoderes</span><span class="eyebrow">Pista 2</span></div>
   <div class="slide-body">
     <header>
       <h2><em>Superpoderes</em></h2>
-      <p class="lead">Para quien quiera ir más allá. Hoy solo la idea: cada pieza tiene su guía en el repositorio.</p>
+      <p class="lead">Servidor, dominio y apps propias. Vemos lo que dé tiempo y el resto queda en el repositorio, con su guía.</p>
     </header>
     <ol class="sp-list">
       <li><a href="#permisos"><span class="eyebrow">01</span><span><strong>Claude Code, con permisos</strong><small>Qué puede hacer y cuándo pregunta</small></span></a></li>

@@ -96,6 +96,7 @@ h3 { font-size: 1.9rem; line-height: 1.1; }
 h1 em, h2 em, h3 em, .accent { font-style: italic; color: var(--brand); }
 p { margin: 0; max-width: 60ch; text-wrap: pretty; }
 .lead { font-size: 1.5rem; line-height: 1.38; max-width: 36ch; }
+.lead--wide { max-width: 62ch; }
 .muted { color: var(--muted-foreground); }
 .small { font-size: 0.86rem; }
 .mono { font-family: var(--font-mono); }
@@ -350,10 +351,6 @@ use, .ink {
 .versus .with .verdict { color: var(--brand); }
 
 /* ---------- Lego pieces ---------- */
-.track { display: grid; gap: 0.8rem; }
-.track + .track { margin-top: 1.1rem; }
-.track-head { display: flex; gap: 1rem; align-items: baseline; }
-.track-head strong { font-family: var(--font-display); font-weight: 500; font-size: 1.6rem; }
 .bricks { display: flex; flex-wrap: wrap; gap: 1.1rem 0.7rem; list-style: none; margin: 0; padding: 0.7rem 0 0; }
 .brick {
   --b: var(--foreground);
@@ -441,9 +438,30 @@ a.brick { transition: transform 0.15s ease; }
 
 /* A closing sentence in the display face. */
 .statement { font-family: var(--font-display); font-size: 2.1rem; line-height: 1.2; max-width: 40ch; }
+.statement + .bricks { margin-top: 1.1rem; }
 
 /* Loop from the last flow node back to the first. */
 .flow-loop--full { grid-column: 1 / 8; margin: 1.2rem calc((100% - 13.5rem) / 8) 0; }
+
+/* API vs MCP, side by side in a narrow column. */
+.versus-mini { display: grid; gap: 1.2rem; align-content: start; }
+.versus-mini p { border-top: 1px solid var(--foreground); padding-top: 0.7rem; display: grid; gap: 0.3rem; font-size: 1.1rem; max-width: none; }
+.versus-mini p.is-key { border-top: 3px solid var(--cta); padding-top: calc(0.7rem - 2px); }
+.versus-mini .eyebrow { color: var(--brand); }
+
+/* Terminal mock-up: inverted colours, prompts in the accent. */
+.term { background: var(--foreground); color: var(--background); border-radius: var(--radius); display: flex; flex-direction: column; }
+.term > .eyebrow { padding: 0.7rem 1.2rem; color: inherit; opacity: 0.6; border-bottom: 1px solid rgb(255 255 255 / 0.12); }
+.term pre { margin: 0; padding: 1.1rem 1.2rem 1.3rem; font-family: var(--font-mono); font-size: 0.95rem; line-height: 1.6; white-space: pre-wrap; }
+.term .t-you { color: var(--cta); }
+.term .t-tool { opacity: 0.7; }
+.term .t-out { opacity: 0.55; }
+.term b { font-weight: 500; text-decoration: underline; text-underline-offset: 0.2em; }
+.demo-list { display: grid; gap: 0.8rem; align-content: start; }
+.demo-list .eyebrow { color: var(--brand); }
+.demo-list ol { margin: 0; padding: 0; list-style: none; counter-reset: d; }
+.demo-list li { counter-increment: d; display: grid; grid-template-columns: 2rem 1fr; padding: 0.6rem 0; border-top: 1px solid var(--border); font-family: var(--font-display); font-style: italic; font-size: 1.35rem; line-height: 1.25; }
+.demo-list li::before { content: counter(d, decimal-leading-zero); font-family: var(--font-mono); font-style: normal; font-size: 0.72rem; color: var(--muted-foreground); padding-top: 0.45rem; }
 
 /* ---------- Brain tree ---------- */
 .tree { list-style: none; margin: 0; padding: 0; font-size: 1.02rem; }
@@ -474,6 +492,7 @@ a.brick { transition: transform 0.15s ease; }
 /* ---------- Figures (inline SVG diagrams) ---------- */
 .fig { width: 100%; display: block; color: var(--foreground); }
 .fig-wrap { width: 100%; max-width: min(58rem, calc(var(--fh, 40vh) * var(--ar, 3))); }
+.fig-wrap--full { max-width: min(100%, calc(var(--fh, 44vh) * var(--ar, 3))); }
 .fig .lbl { font-family: var(--font-sans); font-weight: 500; font-size: 29px; fill: var(--foreground); }
 .fig .cap { font-family: var(--font-mono); font-size: 18px; fill: var(--muted-foreground); letter-spacing: 0.02em; }
 .fig .big { font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: 46px; fill: var(--brand); }
@@ -695,7 +714,6 @@ body.on-cover .chrome .keys, body.on-cover .chrome [data-counter] { visibility: 
   .flow-arrow { margin-top: 2.4rem; }
   .brick { padding: 0.65rem 0.95rem 0.6rem; }
   .brick small { display: none; }
-  .track + .track { margin-top: 0.6rem; }
   .md-pane > .eyebrow { padding: 0.5rem 1.2rem; }
   .md-pane pre { line-height: 1.5; padding: 0.8rem 1.2rem; }
   .md-render { padding: 0.7rem 1.4rem 0.8rem; }
