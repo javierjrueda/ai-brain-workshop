@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guion de la sesión</title>
+<meta name="description" content="Guion de 90 minutos del taller Crea tu cerebro IA: bloques, diapositivas, qué hacer y qué recortar si vas tarde.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%230c1340'/%3E%3Crect x='8' y='20' width='16' height='4' fill='%23d6f34b'/%3E%3C/svg%3E">
+<style>html { font-size: clamp(16px, 0.5vw + 0.6vh, 20px); scroll-snap-type: none; }</style>
+</head>
+<body>
+<main class="doc">
+  <nav class="doc-nav"><a href="index.html">← Volver a la presentación</a><span class="eyebrow">Para el ponente</span></nav>
+
+  <h1>Guion de <em>90 minutos</em></h1>
+  <p class="lead">Una idea por bloque. Si vas tarde, recorta por la columna de la derecha, nunca la demo.</p>
+
+  <div class="timeline" aria-hidden="true">
+    <span style="flex:10"></span><span style="flex:10"></span><span style="flex:15"></span><span style="flex:15"></span><span style="flex:15"></span><span style="flex:10"></span><span style="flex:15"></span>
+  </div>
+  <div class="timeline-labels" aria-hidden="true">
+    <span style="flex:10">0</span><span style="flex:10">10</span><span style="flex:15">20</span><span style="flex:15">35</span><span style="flex:15">50</span><span style="flex:10">65</span><span style="flex:15">75</span><span>90</span>
+  </div>
+
+  <h2>Bloques</h2>
+  <table class="run">
+    <thead><tr><th>Min</th><th>Bloque</th><th>Diapositivas</th><th>Qué hacer</th><th>Si vas tarde</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>0 a 10</td>
+        <td><strong>La idea</strong>y casos reales</td>
+        <td class="slides"><a href="index.html#portada">Portada</a><br><a href="index.html#idea">La idea</a><br><a href="index.html#con-y-sin">Con y sin</a><br><a href="index.html#que-es-un-cerebro">Una carpeta</a><br><a href="index.html#piezas">Piezas</a><br><a href="index.html#marta">Marta</a> y 4 casos</td>
+        <td><ul><li>La frase: la IA ya es muy lista, le falta tu contexto.</li><li>Con y sin: léelo en voz alta, deja que vean la diferencia.</li><li>Casos de Marta: un minuto cada uno, lee la frase entre comillas.</li></ul></td>
+        <td>Enseña solo dos casos (asistencia y retomar) y salta a <a href="index.html#el-patron">el patrón</a>.</td>
+      </tr>
+      <tr>
+        <td>10 a 20</td>
+        <td><strong>Instalar</strong>Claude y abrir una carpeta</td>
+        <td class="slides"><a href="index.html#instalar">Instala</a><br><a href="index.html#chat-y-code">Chat y Code</a></td>
+        <td><ul><li>Pega el enlace del repositorio en el chat de la videollamada.</li><li>Comparte pantalla: descarga ZIP, pestaña Code, elegir carpeta, saludo.</li><li>Pregunta quién ya lo tiene abierto. Quien vaya lento, que mire y lo haga luego.</li></ul></td>
+        <td>No esperes a que todos lo instalen: sigue y que lo hagan durante el bloque siguiente.</td>
+      </tr>
+      <tr>
+        <td>20 a 35</td>
+        <td><strong>Markdown</strong>y el cerebro</td>
+        <td class="slides"><a href="index.html#markdown">Markdown</a><br><a href="index.html#como-se-organiza">Organización</a><br><a href="index.html#cuatro-ideas">Cuatro ideas</a><br><a href="index.html#dos-reglas">Dos reglas</a><br><a href="index.html#crece-solo">Crece solo</a></td>
+        <td><ul><li>Markdown: solo reconocerlo, no escribirlo.</li><li>Abre <code>brain/</code> en la app y enseña el CLAUDE.md real.</li><li>Lanza el ejercicio 01 en directo: que Claude te haga dos o tres preguntas.</li></ul></td>
+        <td>Salta <a href="index.html#cuatro-ideas">cuatro ideas</a>: está en la guía 04.</td>
+      </tr>
+      <tr>
+        <td>35 a 50</td>
+        <td><strong>GitHub</strong>en ligero</td>
+        <td class="slides"><a href="index.html#github">GitHub</a><br><a href="index.html#repo-privado">Repo privado</a></td>
+        <td><ul><li>Tres palabras: main, pull, push. Y commit como foto con frase.</li><li>Enséñalo en GitHub Desktop o pidiéndoselo a Claude, sin terminal.</li><li>Insiste: el cerebro, siempre en repo privado.</li></ul></td>
+        <td>Quédate en el dibujo y la regla del repo privado. El resto, en la guía de GitHub.</td>
+      </tr>
+      <tr>
+        <td>50 a 65</td>
+        <td><strong>Demo</strong>del audio al cerebro</td>
+        <td class="slides"><a href="index.html#audio">Del audio</a><br><a href="index.html#demo">En directo</a></td>
+        <td><ul><li>Graba una nota de voz de un minuto o usa <code>demo/sample-voice-note.md</code>.</li><li>Pega el prompt de la diapositiva y deja que vean los archivos cambiar.</li><li>Cierra con la prueba: «¿Qué decidí sobre X y cuál es el siguiente paso?»</li></ul></td>
+        <td>No recortes este bloque. Es el momento «ajá».</td>
+      </tr>
+      <tr>
+        <td>65 a 75</td>
+        <td><strong>Superpoderes</strong>vista previa</td>
+        <td class="slides"><a href="index.html#superpoderes">Índice</a><br><a href="index.html#permisos">Permisos</a><br><a href="index.html#tokens">Tokens</a><br><a href="index.html#servidor">Servidor</a><br><a href="index.html#artifacts">Artifacts</a><br><a href="index.html#app-iphone">iPhone</a></td>
+        <td><ul><li>Solo la idea de cada pieza: un minuto y medio por diapositiva.</li><li>Tokens: la regla de los secretos es lo único obligatorio.</li><li>Anuncia que esto es material para una segunda sesión.</li></ul></td>
+        <td>Enseña solo el índice de Superpoderes y el dibujo del servidor.</td>
+      </tr>
+      <tr>
+        <td>75 a 90</td>
+        <td><strong>Preguntas</strong>y ejercicios</td>
+        <td class="slides"><a href="index.html#ejercicios">Ejercicios</a><br><a href="index.html#preguntas">Preguntas</a></td>
+        <td><ul><li>Deja la diapositiva de ejercicios mientras respondes.</li><li>Recuerda: «Quiero hacer el ejercicio 1» es la forma de empezar en casa.</li></ul></td>
+        <td>Lo que no dé tiempo, al chat o por correo.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Antes de empezar</h2>
+  <ul class="checklist">
+    <li>App de Claude abierta y con sesión iniciada (plan Pro o superior).</li>
+    <li>Una copia limpia del repositorio en una carpeta nueva para la demo.</li>
+    <li>Nota de voz de muestra preparada o <code>demo/sample-voice-note.md</code> a mano.</li>
+    <li>Enlace del repositorio copiado para pegarlo en el chat.</li>
+    <li>Notificaciones silenciadas y pestañas personales cerradas.</li>
+    <li>Presentación abierta en el navegador y en pantalla completa (<kbd>F</kbd>).</li>
+    <li>Sin datos reales de personas en la carpeta de la demo.</li>
+    <li>Agua.</li>
+  </ul>
+
+  <h2>Atajos de la presentación</h2>
+  <table class="run">
+    <tbody>
+      <tr><td><kbd>→</kbd> <kbd>Espacio</kbd> <kbd>AvPág</kbd></td><td>Siguiente diapositiva</td></tr>
+      <tr><td><kbd>←</kbd> <kbd>RePág</kbd></td><td>Anterior</td></tr>
+      <tr><td><kbd>↓</kbd> <kbd>↑</kbd></td><td>Siguiente o anterior; si la diapositiva no cabe, primero desplaza</td></tr>
+      <tr><td><kbd>F</kbd></td><td>Pantalla completa</td></tr>
+      <tr><td><kbd>I</kbd> o <kbd>Esc</kbd></td><td>Índice para saltar a cualquier diapositiva</td></tr>
+      <tr><td><kbd>Inicio</kbd> <kbd>Fin</kbd></td><td>Primera y última</td></tr>
+    </tbody>
+  </table>
+</main>
+</body>
+</html>

@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="es" data-repo="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crea tu cerebro IA</title>
+<meta name="description" content="Taller de 90 minutos: la IA ya es muy lista, lo único que le falta es tu contexto. Un cerebro es una carpeta de archivos que Claude lee antes de trabajar.">
+<meta name="theme-color" content="#f7f6f1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%230c1340'/%3E%3Crect x='8' y='20' width='16' height='4' fill='%23d6f34b'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- Icon sprite: stroke icons on a 48px grid, reused by <use>. -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-person" viewBox="0 0 48 48"><g><circle vector-effect="non-scaling-stroke" cx="24" cy="16" r="7"/><path vector-effect="non-scaling-stroke" d="M10 41c0-8 6.3-13 14-13s14 5 14 13"/></g></symbol>
+  <symbol id="i-folder" viewBox="0 0 48 48"><g><path vector-effect="non-scaling-stroke" d="M5 13a2 2 0 0 1 2-2h11l4 4h19a2 2 0 0 1 2 2v20a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/><path vector-effect="non-scaling-stroke" d="M13 25h22M13 31h15"/></g></symbol>
+  <symbol id="i-spark" viewBox="0 0 48 48"><g><path vector-effect="non-scaling-stroke" d="M24 5c1.6 10.4 8.6 17.4 19 19-10.4 1.6-17.4 8.6-19 19-1.6-10.4-8.6-17.4-19-19 10.4-1.6 17.4-8.6 19-19z"/></g></symbol>
+  <symbol id="i-bubble" viewBox="0 0 48 48"><g><path vector-effect="non-scaling-stroke" d="M8 9h32a3 3 0 0 1 3 3v19a3 3 0 0 1-3 3H21l-9 7v-7H8a3 3 0 0 1-3-3V12a3 3 0 0 1 3-3z"/><path vector-effect="non-scaling-stroke" d="M14 19h20M14 25h13"/></g></symbol>
+  <symbol id="i-laptop" viewBox="0 0 48 48"><g><rect vector-effect="non-scaling-stroke" x="9" y="11" width="30" height="20" rx="2"/><path vector-effect="non-scaling-stroke" d="M4 35h40l-2.5 4h-35z"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 48 48"><g><rect vector-effect="non-scaling-stroke" x="15" y="4" width="18" height="40" rx="3.5"/><path vector-effect="non-scaling-stroke" d="M21.5 39h5"/></g></symbol>
+  <symbol id="i-server" viewBox="0 0 48 48"><g><rect vector-effect="non-scaling-stroke" x="7" y="7" width="34" height="14" rx="2"/><rect vector-effect="non-scaling-stroke" x="7" y="27" width="34" height="14" rx="2"/><path vector-effect="non-scaling-stroke" d="M13 14h2M13 34h2M25 14h10M25 34h10"/></g></symbol>
+  <symbol id="i-cloud" viewBox="0 0 48 48"><g><path vector-effect="non-scaling-stroke" d="M14.5 37h21.5a8 8 0 0 0 1.2-15.9A12 12 0 0 0 14 18.6 9.3 9.3 0 0 0 14.5 37z"/></g></symbol>
+  <symbol id="i-globe" viewBox="0 0 48 48"><g><circle vector-effect="non-scaling-stroke" cx="24" cy="24" r="17"/><path vector-effect="non-scaling-stroke" d="M7 24h34M24 7c-5 5-7.5 10.7-7.5 17s2.5 12 7.5 17c5-5 7.5-10.7 7.5-17S29 12 24 7z"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 48 48"><g><path vector-effect="non-scaling-stroke" d="M24 5l15 5v12c0 10-6.5 17-15 21-8.5-4-15-11-15-21V10z"/><path vector-effect="non-scaling-stroke" d="M17.5 24l4.5 4.5 8.5-9"/></g></symbol>
+  <symbol id="i-key" viewBox="0 0 48 48"><g><circle vector-effect="non-scaling-stroke" cx="15" cy="24" r="7"/><path vector-effect="non-scaling-stroke" d="M22 24h20M36 24v6M41 24v4"/></g></symbol>
+  <symbol id="i-mic" viewBox="0 0 48 48"><g><rect vector-effect="non-scaling-stroke" x="18" y="5" width="12" height="22" rx="6"/><path vector-effect="non-scaling-stroke" d="M11 22a13 13 0 0 0 26 0M24 35v8M18 43h12"/></g></symbol>
+  <symbol id="i-doc" viewBox="0 0 48 48"><g><path vector-effect="non-scaling-stroke" d="M12 5h17l9 9v29H12z"/><path vector-effect="non-scaling-stroke" d="M29 5v9h9M17 22h15M17 28h15M17 34h10"/></g></symbol>
+  <symbol id="i-lock" viewBox="0 0 48 48"><g><rect vector-effect="non-scaling-stroke" x="10" y="21" width="28" height="21" rx="2"/><path vector-effect="non-scaling-stroke" d="M16 21v-6a8 8 0 0 1 16 0v6"/></g></symbol>
+  <symbol id="i-sheet" viewBox="0 0 48 48"><g><rect vector-effect="non-scaling-stroke" x="7" y="8" width="34" height="32" rx="2"/><path vector-effect="non-scaling-stroke" d="M7 17h34M7 26h34M7 33h34M18 8v32"/></g></symbol>
+  <defs>
+    <marker id="ah" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path vector-effect="non-scaling-stroke" d="M1 1 L11 6 L1 11" fill="none" stroke="#0c1340" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+</svg>
+
+<main>
+
+<!-- ================================================================ 01 -->
+<section class="slide slide--cover" id="portada" data-title="Portada">
+  <canvas class="dither" data-dither="moon" aria-hidden="true"></canvas>
+  <div class="slide-head">
+    <span class="eyebrow">Taller · 90 minutos · Sin código</span>
+  </div>
+  <div class="slide-body">
+    <div class="cover-copy" data-dither-copy>
+      <h1>Crea tu <em>cerebro</em> IA</h1>
+      <p class="lead">La IA ya es muy lista. Lo único que le falta es tu contexto.</p>
+      <div class="cover-meta"><span>Javier J. Rueda</span><span>Pulsa <kbd>→</kbd> para empezar</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ Agenda -->
+<section class="slide" id="hoy" data-title="Hoy, en 90 minutos">
+  <div class="slide-head"><span class="eyebrow">Mapa de la sesión</span><span class="eyebrow">90 min</span></div>
+  <div class="slide-body">
+    <header><h2>Hoy, en <em>90 minutos</em></h2></header>
+    <ol class="agenda">
+      <li><a href="#idea"><span class="eyebrow">01</span><span><strong>La idea</strong><small>Por qué le falta tu contexto</small></span></a></li>
+      <li><a href="#marta"><span class="eyebrow">02</span><span><strong>Casos reales</strong><small>Sin una línea de código</small></span></a></li>
+      <li><a href="#instalar"><span class="eyebrow">03</span><span><strong>Instala Claude</strong><small>Y abre una carpeta</small></span></a></li>
+      <li><a href="#markdown"><span class="eyebrow">04</span><span><strong>Markdown y el cerebro</strong><small>Cómo se escribe, cómo se ordena</small></span></a></li>
+      <li><a href="#github"><span class="eyebrow">05</span><span><strong>GitHub sin miedo</strong><small>main, pull y push</small></span></a></li>
+      <li><a href="#audio"><span class="eyebrow">06</span><span><strong>Del audio al cerebro</strong><small>Demo en directo</small></span></a></li>
+      <li><a href="#superpoderes"><span class="eyebrow">07</span><span><strong>Superpoderes</strong><small>Para quien quiera ir más allá</small></span></a></li>
+      <li><a href="#ejercicios"><span class="eyebrow">08</span><span><strong>Ejercicios</strong><small>Para seguir en casa</small></span></a></li>
+      <li><a href="#preguntas"><span class="eyebrow">09</span><span><strong>Preguntas</strong><small>Todas valen</small></span></a></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================================================================ 01 La idea -->
+<section class="slide" id="idea" data-title="La inteligencia ya está">
+  <div class="slide-head"><span class="eyebrow">01 · La idea</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <h2>La inteligencia <em>ya está</em>.</h2>
+    <div class="cols cols-2">
+      <p class="lead">Los modelos de hoy razonan, escriben, analizan datos y programan mejor que la mayoría de nosotros. Estamos muy cerca de lo que llaman AGI.</p>
+      <p class="lead">Pero cada conversación empieza de cero. No sabe quién eres, qué haces ni cómo trabajas. Lo que le falta es <mark>tu contexto</mark>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="con-y-sin" data-title="La misma pregunta, con y sin contexto">
+  <div class="slide-head"><span class="eyebrow">01 · La idea</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <header>
+      <h2>La misma pregunta, <em>con y sin contexto</em></h2>
+      <p class="prompt">Dame 3 ideas para publicar en LinkedIn esta semana.</p>
+    </header>
+    <div class="cols cols-2 versus">
+      <div class="side without">
+        <span class="eyebrow">Sin contexto</span>
+        <ol>
+          <li>5 hábitos de productividad que cambiarán tu semana</li>
+          <li>Tendencias de diseño para 2027</li>
+          <li>Una reflexión sobre el liderazgo</li>
+        </ol>
+        <p class="verdict">Vale para cualquiera. No vale para ti.</p>
+      </div>
+      <div class="side with">
+        <span class="eyebrow">Con tu cerebro</span>
+        <ol>
+          <li>El antes y después de la marca de la panadería, con lo que aprendimos del cliente</li>
+          <li>Por qué dejé de cobrar por horas: los números de mis últimos seis proyectos</li>
+          <li>Invitación al taller de tipografía del jueves, con plazas para tu equipo</li>
+        </ol>
+        <p class="verdict">Tu tono, tus clientes, tu agenda.</p>
+      </div>
+    </div>
+    <p class="more"><span>Ejemplo inventado. Compruébalo tú:</span><a href="../base/exercises/02-with-and-without-brain.md">Ejercicio 02 · Con y sin cerebro</a></p>
+  </div>
+</section>
+
+<section class="slide" id="que-es-un-cerebro" data-title="Un cerebro es una carpeta">
+  <div class="slide-head"><span class="eyebrow">01 · La idea</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <header>
+      <h2>Un cerebro es <em>una carpeta</em></h2>
+      <p class="lead">Archivos de texto que Claude lee antes de ponerse a trabajar. Como el briefing que le das a alguien nuevo el primer día.</p>
+    </header>
+    <div class="flow" role="img" aria-label="Tú, con tus notas, reuniones e ideas, alimentas tu cerebro, una carpeta de archivos .md. Claude lo lee antes de empezar y te da respuestas que suenan a alguien que te conoce. Lo que aprende vuelve al cerebro.">
+      <div class="flow-node"><div class="tile"><svg class="icon"><use href="#i-person"/></svg></div><strong>Tú</strong><span>notas, reuniones, ideas</span></div>
+      <div class="flow-arrow"></div>
+      <div class="flow-node is-key"><div class="tile"><svg class="icon"><use href="#i-folder"/></svg></div><strong>Tu cerebro</strong><span>archivos .md en una carpeta</span></div>
+      <div class="flow-arrow"></div>
+      <div class="flow-node"><div class="tile"><svg class="icon"><use href="#i-spark"/></svg></div><strong>Claude</strong><span>lo lee antes de empezar</span></div>
+      <div class="flow-arrow"></div>
+      <div class="flow-node"><div class="tile"><svg class="icon"><use href="#i-bubble"/></svg></div><strong>Respuestas</strong><span>que suenan a alguien que te conoce</span></div>
+      <div class="flow-loop"><span>aprende y actualiza el cerebro</span></div>
+    </div>
+    <p class="more"><span>No tienes que leerlo ni ordenarlo: Claude lo mantiene por ti.</span><a href="../base/01-context-and-brain.md">Guía 01 · Contexto y cerebro</a></p>
+  </div>
+</section>
+
+<section class="slide" id="piezas" data-title="Piezas de Lego">
+  <div class="slide-head"><span class="eyebrow">01 · La idea</span><span class="eyebrow">Lo que te llevas</span></div>
+  <div class="slide-body">
+    <header>
+      <h2>Te llevas <em>piezas de Lego</em></h2>
+      <p class="lead">Cada pieza funciona sola y encaja con las demás cuando la necesites. No hace falta montarlo todo hoy.</p>
+    </header>
+    <div>
+      <div class="track">
+        <div class="track-head"><strong>Pista 1 · Base</strong><span class="eyebrow">Sin código · hoy</span></div>
+        <ul class="bricks">
+          <li><a class="brick brick--key" href="../base/01-context-and-brain.md">Tu cerebro<small>guía 01</small></a></li>
+          <li><a class="brick brick--solid" href="../base/02-markdown.md">Markdown<small>guía 02</small></a></li>
+          <li><a class="brick brick--solid" href="../base/03-claude-app-and-claude-code.md">La app de Claude<small>guía 03</small></a></li>
+          <li><a class="brick brick--solid" href="../base/04-how-a-brain-is-organised.md">Cómo se ordena<small>guía 04</small></a></li>
+          <li><a class="brick brick--solid" href="../base/05-meetings-and-voice-notes.md">Reuniones al cerebro<small>guía 05</small></a></li>
+          <li><a class="brick brick--solid" href="../base/06-automate-a-boring-task.md">Tareas aburridas<small>guía 06</small></a></li>
+          <li><a class="brick brick--solid" href="../base/07-recruiting-with-ai.md">CVs y LinkedIn<small>guía 07</small></a></li>
+        </ul>
+      </div>
+      <div class="track">
+        <div class="track-head"><strong>Pista 2 · Superpoderes</strong><span class="eyebrow">Opcional · otro día</span></div>
+        <ul class="bricks">
+          <li><a class="brick" href="../superpowers/01-claude-code-permissions.md">Permisos<small>01</small></a></li>
+          <li><a class="brick" href="../superpowers/02-github.md">GitHub<small>02</small></a></li>
+          <li><a class="brick" href="../superpowers/03-api-tokens-and-env.md">Tokens y .env<small>03</small></a></li>
+          <li><a class="brick" href="../superpowers/04-hetzner-server.md">Servidor<small>04 · Hetzner</small></a></li>
+          <li><a class="brick" href="../superpowers/05-tailscale.md">Red privada<small>05 · Tailscale</small></a></li>
+          <li><a class="brick" href="../superpowers/06-cloudflare-domain-and-tunnel.md">Dominio<small>06 · Cloudflare</small></a></li>
+          <li><a class="brick" href="../superpowers/07-claude-artifacts.md">Artifacts<small>07</small></a></li>
+          <li><a class="brick" href="../superpowers/08-web-app-on-your-iphone.md">App en el iPhone<small>08</small></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ 02 Casos reales -->
+<section class="slide" id="marta" data-title="Marta no programa">
+  <div class="slide-head"><span class="eyebrow">02 · Casos reales</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <h2>Marta <em>no programa</em></h2>
+    <div class="cols cols-7-5 align-center">
+      <p class="lead">Dirige un equipo. No sabe programar y no lo necesita. Habla con Claude como con un compañero y recibe hojas de Excel e informes.</p>
+      <div class="stack">
+        <span class="eyebrow">Cuatro cosas que ya no hace a mano</span>
+        <ol class="how">
+          <li>Comprobar la asistencia a clase</li>
+          <li>Sumar horas de formación</li>
+          <li>Perseguir reuniones de seguimiento</li>
+          <li>Recordar conversaciones antiguas</li>
+        </ol>
+      </div>
+    </div>
+    <p class="more"><span>Caso real. Nombre y datos cambiados.</span></p>
+  </div>
+</section>
+
+<section class="slide" id="caso-asistencia" data-title="Caso 1 · Asistencia al 75 %">
+  <div class="slide-head"><span class="eyebrow">02 · Caso 1 · Asistencia</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <div class="cols cols-7-5">
+      <p class="case-quote">¿Quién de mi equipo ha venido al menos al 75 % de las clases este trimestre?</p>
+      <div class="stack-lg">
+        <div class="stack">
+          <span class="eyebrow">Qué hace Claude</span>
+          <ol class="how">
+            <li>Lee la lista de inscritos y los informes de asistencia.</li>
+            <li>Cruza los datos persona a persona.</li>
+            <li>Calcula el porcentaje de cada una y marca quién no llega.</li>
+          </ol>
+        </div>
+        <div class="result"><span class="file"><svg class="icon"><use href="#i-sheet"/></svg>asistencia-trimestre.xlsx</span><span class="muted">Quién cumple y quién no, listo para enviar.</span></div>
+      </div>
+    </div>
+    <p class="more"><a href="../base/examples/training-attendance.md">Ejemplo completo · asistencia</a></p>
+  </div>
+</section>
+
+<section class="slide" id="caso-formacion" data-title="Caso 2 · Horas de formación">
+  <div class="slide-head"><span class="eyebrow">02 · Caso 2 · Horas de formación</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <div class="cols cols-7-5">
+      <p class="case-quote">Hazme una tabla con todas las formaciones del año: persona, curso, fecha y horas. Es para el informe de la subvención.</p>
+      <div class="stack-lg">
+        <div class="stack">
+          <span class="eyebrow">Qué hace Claude</span>
+          <ol class="how">
+            <li>Lee la carpeta de certificados y diplomas.</li>
+            <li>Saca persona, curso, fecha y horas de cada uno.</li>
+            <li>Suma por persona y avisa si falta algún dato.</li>
+          </ol>
+        </div>
+        <div class="result"><span class="file"><svg class="icon"><use href="#i-sheet"/></svg>formacion-2026.xlsx</span><span class="muted">Lista para la gestoría.</span></div>
+      </div>
+    </div>
+    <p class="more"><a href="../base/examples/training-hours-report.md">Ejemplo completo · horas de formación</a></p>
+  </div>
+</section>
+
+<section class="slide" id="caso-seguimiento" data-title="Caso 3 · Reuniones de seguimiento">
+  <div class="slide-head"><span class="eyebrow">02 · Caso 3 · Reuniones de seguimiento</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <div class="cols cols-7-5">
+      <p class="case-quote">¿Con quién de mi equipo no he tenido reunión de seguimiento este mes? Búscame huecos.</p>
+      <div class="stack-lg">
+        <div class="stack">
+          <span class="eyebrow">Qué hace Claude</span>
+          <ol class="how">
+            <li>Mira tu calendario con el conector de Google o Microsoft.</li>
+            <li>Lista a quién te falta ver este mes.</li>
+            <li>Propone huecos libres y prepara las invitaciones.</li>
+          </ol>
+        </div>
+        <div class="result"><span class="file"><svg class="icon"><use href="#i-doc"/></svg>pendientes + borradores</span><span class="muted">Tú revisas antes de enviar nada.</span></div>
+      </div>
+    </div>
+    <p class="more"><a href="../base/examples/follow-up-meetings.md">Ejemplo completo · seguimiento</a></p>
+  </div>
+</section>
+
+<section class="slide" id="caso-retomar" data-title="Caso 4 · Retomar una conversación">
+  <div class="slide-head"><span class="eyebrow">02 · Caso 4 · Retomar una conversación</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <div class="cols cols-7-5">
+      <p class="case-quote">¿Te acuerdas de lo que hablamos del proveedor nuevo? Retómalo, tengo novedades.</p>
+      <div class="stack-lg">
+        <div class="stack">
+          <span class="eyebrow">Qué hace Claude</span>
+          <ol class="how">
+            <li>Busca en el cerebro las notas de aquella conversación.</li>
+            <li>Resume dónde lo dejasteis y qué quedó pendiente.</li>
+            <li>Sigue con lo nuevo y lo guarda para la próxima vez.</li>
+          </ol>
+        </div>
+        <div class="result"><span class="file"><svg class="icon"><use href="#i-folder"/></svg>meetings/ actualizado</span><span class="muted">Ya no empiezas de cero.</span></div>
+      </div>
+    </div>
+    <p class="more"><a href="../base/examples/resume-a-conversation.md">Ejemplo completo · retomar</a></p>
+  </div>
+</section>
+
+<section class="slide" id="el-patron" data-title="Siempre el mismo patrón">
+  <div class="slide-head"><span class="eyebrow">02 · El patrón</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <h2>Siempre es <em>el mismo patrón</em></h2>
+    <div class="cols cols-4">
+      <div class="cell"><span class="eyebrow">01</span><h3>Cuéntale la tarea</h3><p>Como a un compañero: qué miras, de dónde salen los datos y qué necesitas al final.</p></div>
+      <div class="cell"><span class="eyebrow">02</span><h3>Dale los archivos</h3><p>Ponlos en la carpeta. Si le falta algo, te lo pide.</p></div>
+      <div class="cell"><span class="eyebrow">03</span><h3>Revisa el resultado</h3><p>Si algo no cuadra, díselo con normalidad, como a una persona.</p></div>
+      <div class="cell is-key"><span class="eyebrow">04</span><h3>«Guárdalo en mi cerebro»</h3><p>La próxima vez ya sabe cómo lo haces.</p></div>
+    </div>
+    <p class="more"><span>Más ideas: cribar CVs según los requisitos de un puesto, preparar una búsqueda de candidatos en LinkedIn, resumir reuniones.</span><a href="../base/06-automate-a-boring-task.md">Guía 06 · Tareas aburridas</a><a href="../base/07-recruiting-with-ai.md">Guía 07 · CVs y LinkedIn</a></p>
+  </div>
+</section>
+
+<!-- ================================================================ 03 Instalar -->
+<section class="slide" id="instalar" data-title="Instala Claude y abre una carpeta">
+  <div class="slide-head"><span class="eyebrow">03 · Manos a la obra</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <h2>Instala Claude y <em>abre una carpeta</em></h2>
+    <div class="cols cols-4">
+      <div class="cell"><span class="eyebrow">01 · Descarga</span><h3><a href="https://claude.ai/download">claude.ai/download</a></h3><p>Para usar Code necesitas un plan de pago (Pro o superior).</p></div>
+      <div class="cell"><span class="eyebrow">02 · El material</span><h3>Descarga el taller</h3><p>En la página del repositorio: botón verde <b>Code</b>, luego <b>Download ZIP</b>. Descomprímelo.</p></div>
+      <div class="cell"><span class="eyebrow">03 · Abre</span><h3>Pestaña Code</h3><p>En la app, elige la carpeta que acabas de descargar.</p></div>
+      <div class="cell is-key"><span class="eyebrow">04 · Saluda</span><h3>Escribe esto:</h3><p class="mono" style="color:var(--foreground)">Hola, quiero empezar el taller. Guíame.</p></div>
+    </div>
+    <p class="more"><span>Claude lee el archivo CLAUDE.md de la carpeta y se convierte en tu profesor.</span><a href="../base/03-claude-app-and-claude-code.md">Guía 03 · La app de Claude</a></p>
+  </div>
+</section>
+
+<section class="slide" id="chat-y-code" data-title="Chat y Code">
+  <div class="slide-head"><span class="eyebrow">03 · Manos a la obra</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <h2>El mismo Claude, <em>sentado en tu mesa</em></h2>
+    <div class="cols cols-2">
+      <div class="cell"><span class="eyebrow">Chat · claude.ai</span><h3>Un asesor al teléfono</h3><p>Le pegas texto y te contesta. Cuando cuelgas, se olvida.</p></div>
+      <div class="cell is-key"><span class="eyebrow">Code · en la app</span><h3>Un asistente con acceso a tus papeles</h3><p>Abre tu carpeta, lee tu cerebro y crea o cambia archivos: Excel, informes, documentos.</p></div>
+    </div>
+    <div class="cols cols-2">
+      <p><b>CLAUDE.md</b> son las instrucciones de la carpeta. Si existe, Claude lo lee siempre primero.</p>
+      <p><b>Permisos.</b> Claude pregunta antes de cambiar nada. Si no entiendes la petición: <i>«¿Qué vas a hacer exactamente?»</i></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ 04 Markdown y cerebro -->
+<section class="slide" id="markdown" data-title="Markdown en una pantalla">
+  <div class="slide-head"><span class="eyebrow">04 · Markdown</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <h2>Markdown <em>en una pantalla</em></h2>
+    <div class="cols cols-2">
+      <div class="md-pane"><span class="eyebrow">Escribes · sobre-mi.md</span>
+<pre><b>#</b> Sobre mí
+
+<b>##</b> Cómo me gusta trabajar
+<b>-</b> Respuestas cortas, primero ejemplos
+<b>-</b> <b>**</b>Nunca<b>**</b> jerga corporativa
+<b>- [ ]</b> Revisar la propuesta del jueves</pre>
+      </div>
+      <div class="md-pane"><span class="eyebrow">Se ve así</span>
+        <div class="md-render">
+          <h4>Sobre mí</h4>
+          <h5>Cómo me gusta trabajar</h5>
+          <ul>
+            <li>Respuestas cortas, primero ejemplos</li>
+            <li><b>Nunca</b> jerga corporativa</li>
+            <li class="check">Revisar la propuesta del jueves</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="md-keys">
+      <div><code># </code><span>título</span></div>
+      <div><code>## </code><span>subtítulo</span></div>
+      <div><code>- </code><span>lista</span></div>
+      <div><code>**texto**</code><span>negrita</span></div>
+      <div><code>[texto](web)</code><span>enlace</span></div>
+      <div><code>- [ ]</code><span>casilla</span></div>
+    </div>
+    <p class="more"><span>Texto plano: lo lee cualquier programa y cualquier IA, hoy y dentro de 20 años. No tienes que escribirlo, solo reconocerlo.</span><a href="../base/02-markdown.md">Guía 02 · Markdown</a></p>
+  </div>
+</section>
+
+<section class="slide" id="como-se-organiza" data-title="Cómo se organiza un cerebro">
+  <div class="slide-head"><span class="eyebrow">04 · El cerebro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <h2>Cómo se <em>organiza</em> un cerebro</h2>
+    <div class="cols cols-7-5 align-center">
+      <ul class="tree" aria-label="Carpeta brain">
+        <li class="is-root"><span class="path">brain/</span><span class="desc">tu cerebro</span></li>
+        <li class="is-sign"><span class="path"><i>├─ </i>CLAUDE.md</span><span class="desc">el mapa y las reglas</span></li>
+        <li><span class="path"><i>├─ </i>about-me.md</span><span class="desc">quién eres y cómo trabajas</span></li>
+        <li><span class="path"><i>├─ </i>my-work.md</span><span class="desc">qué haces, para quién, cómo</span></li>
+        <li><span class="path"><i>├─ </i>sources.md</span><span class="desc">lo que lees y sigues</span></li>
+        <li><span class="path"><i>├─ </i>projects/</span><span class="desc">un proyecto por carpeta</span></li>
+        <li><span class="path"><i>├─ </i>clients/</span><span class="desc">un cliente por carpeta, con su CLAUDE.md</span></li>
+        <li><span class="path"><i>├─ </i>meetings/</span><span class="desc">lo que se dice en reuniones</span></li>
+        <li class="is-private"><span class="path"><i>├─ </i>personal/</span><span class="desc">nunca sale de tu ordenador</span></li>
+        <li><span class="path"><i>└─ </i>.claude/skills/</span><span class="desc">recetas que se repiten</span></li>
+      </ul>
+      <div class="analogy">
+        <span class="eyebrow">Es un edificio de oficinas</span>
+        <p>En el vestíbulo, <em>el mapa</em>. En cada planta, <em>su cartel</em>. Y una sala con llave que <em>solo abres tú</em>.</p>
+      </div>
+    </div>
+    <p class="more"><a href="../base/04-how-a-brain-is-organised.md">Guía 04 · Cómo se organiza un cerebro</a><a href="../brain/">La plantilla: brain/</a></p>
+  </div>
+</section>
+
+<section class="slide" id="cuatro-ideas" data-title="Cuatro ideas que lo hacen funcionar">
+  <div class="slide-head"><span class="eyebrow">04 · El cerebro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <h2>Cuatro ideas que <em>lo hacen funcionar</em></h2>
+    <div class="cols cols-4">
+      <div class="cell"><span class="eyebrow">01 · Carteles</span><h3>Un CLAUDE.md en cada carpeta importante</h3><p>Instrucciones cortas, cerca de donde se aplican. AGENTS.md es un enlace al mismo archivo, para Codex.</p></div>
+      <div class="cell"><span class="eyebrow">02 · Enlaces</span><h3>Los archivos se enlazan</h3><p>El cliente apunta a su proyecto y el proyecto a sus reuniones. La IA sigue el rastro en vez de buscar.</p></div>
+      <div class="cell"><span class="eyebrow">03 · Privacidad</span><h3>Lo privado, en personal/</h3><p>Precios, contactos, salarios. Donde estaba queda una miga de pan: «detalles en personal/».</p></div>
+      <div class="cell"><span class="eyebrow">04 · Skills</span><h3>Recetas que se repiten</h3><p>Cuando algo funciona: «Convierte lo que acabamos de hacer en una skill».</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="dos-reglas" data-title="Dos reglas de oro">
+  <div class="slide-head"><span class="eyebrow">04 · El cerebro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <h2>Dos reglas <em>de oro</em></h2>
+    <div class="cols cols-2">
+      <div class="cell"><span class="eyebrow">01 · Idioma</span><h3 class="display" style="font-family:var(--font-display);font-weight:500;font-size:2.4rem">El cerebro se escribe en inglés</h3><p>Tú hablas en tu idioma. Claude traduce y guarda en inglés, que es como mejor lo entiende.</p></div>
+      <div class="cell"><span class="eyebrow">02 · Secretos</span><h3 class="display" style="font-family:var(--font-display);font-weight:500;font-size:2.4rem">Las contraseñas no van en el cerebro</h3><p>Van en un archivo aparte, <code>.env</code>, que nunca se sube. Lo vemos en Superpoderes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="crece-solo" data-title="El cerebro crece solo">
+  <div class="slide-head"><span class="eyebrow">04 · El cerebro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <span class="eyebrow">El cerebro crece solo. Solo necesitas dos frases:</span>
+    <p class="phrase"><span class="q">«</span>Guárdalo en mi cerebro.<span class="q">»</span></p>
+    <p class="phrase"><span class="q">«</span>¿Te acuerdas de lo que hablamos de X? <em class="accent">Sigamos.</em><span class="q">»</span></p>
+    <p class="more"><span>Empieza hoy: Claude te entrevista y escribe about-me.md por ti.</span><a href="../base/exercises/01-introduce-yourself.md">Ejercicio 01 · Preséntate a la IA</a></p>
+  </div>
+</section>
+
+<!-- ================================================================ 05 GitHub -->
+<section class="slide" id="github" data-title="GitHub sin miedo">
+  <div class="slide-head"><span class="eyebrow">05 · Guárdalo en la nube</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
+  <div class="slide-body">
+    <header>
+      <h2>GitHub <em>sin miedo</em></h2>
+      <p class="lead">Un repositorio es una carpeta con historia, guardada en la nube. Como Google Drive con máquina del tiempo.</p>
+    </header>
+    <div class="fig-wrap" style="--ar: 3.16">
+      <svg class="fig fig-wide" viewBox="0 0 1200 380" role="img" aria-label="Tu ordenador envía cambios a GitHub con push y trae lo último con pull. En GitHub, main es la versión buena, con su historia de cambios.">
+        <use href="#i-laptop" x="105" y="60" width="160" height="160"/>
+        <text class="lbl" x="185" y="262" text-anchor="middle">Tu ordenador</text>
+        <text class="cap" x="185" y="292" text-anchor="middle">tu copia</text>
+
+        <line class="ink" x1="320" y1="130" x2="880" y2="130" marker-end="url(#ah)"/>
+        <text class="big" x="600" y="110" text-anchor="middle">push</text>
+        <text class="cap" x="600" y="164" text-anchor="middle">envía tus cambios a la nube</text>
+
+        <line class="ink" x1="880" y1="225" x2="320" y2="225" marker-end="url(#ah)"/>
+        <text class="big" x="600" y="205" text-anchor="middle">pull</text>
+        <text class="cap" x="600" y="259" text-anchor="middle">trae lo último a tu ordenador</text>
+
+        <use href="#i-cloud" x="935" y="50" width="170" height="170"/>
+        <text class="lbl" x="1020" y="262" text-anchor="middle">GitHub</text>
+        <line class="ink" x1="915" y1="335" x2="1135" y2="335"/>
+        <circle class="ink bg" cx="925" cy="335" r="8"/>
+        <circle class="ink bg" cx="977" cy="335" r="8"/>
+        <circle class="ink bg" cx="1029" cy="335" r="8"/>
+        <circle class="ink bg" cx="1081" cy="335" r="8"/>
+        <circle class="ink lime" cx="1133" cy="335" r="9"/>
+        <text class="cap" x="895" y="341" text-anchor="end">main</text>
+        <text class="cap" x="1020" y="300" text-anchor="middle">en la nube</text>
+      </svg>
+      <svg class="fig fig-tall" viewBox="0 0 400 650" role="img" aria-label="Tu ordenador envía cambios a GitHub con push y trae lo último con pull. En GitHub, main es la versión buena, con su historia de cambios.">
+        <use href="#i-laptop" x="125" y="0" width="150" height="150"/>
+        <text class="lbl" x="200" y="172" text-anchor="middle">Tu ordenador</text>
+        <text class="cap" x="200" y="198" text-anchor="middle">tu copia</text>
+
+        <line class="ink" x1="170" y1="228" x2="170" y2="400" marker-end="url(#ah)"/>
+        <text class="big" x="150" y="310" text-anchor="end">push</text>
+        <text class="cap" x="150" y="336" text-anchor="end">envía cambios</text>
+
+        <line class="ink" x1="230" y1="400" x2="230" y2="228" marker-end="url(#ah)"/>
+        <text class="big" x="250" y="310">pull</text>
+        <text class="cap" x="250" y="336">trae lo último</text>
+
+        <use href="#i-cloud" x="120" y="400" width="160" height="160"/>
+        <text class="lbl" x="200" y="572" text-anchor="middle">GitHub</text>
+        <line class="ink" x1="110" y1="620" x2="300" y2="620"/>
+        <circle class="ink bg" cx="120" cy="620" r="8"/>
+        <circle class="ink bg" cx="165" cy="620" r="8"/>
+        <circle class="ink bg" cx="210" cy="620" r="8"/>
+        <circle class="ink bg" cx="255" cy="620" r="8"/>
+        <circle class="ink lime" cx="298" cy="620" r="9"/>
+        <text class="cap" x="96" y="626" text-anchor="end">main</text>
+      </svg>
+    </div>
+    <p class="more"><span><b>main</b> es la versión buena. Un <b>commit</b> es una foto de tus cambios con una frase que explica qué cambió.</span><a href="../superpowers/02-github.md">Guía · GitHub</a></p>
+  </div>
+</section>
+
+<section class="slide" id="repo-privado" data-title="Tu cerebro, en un repo privado">
+  <div class="slide-head"><span class="eyebrow">05 · Guárdalo en la nube</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
+  <div class="slide-body">
+    <h2>Tu cerebro, en un repo <em>privado</em></h2>
+    <div class="cols cols-2">
+      <div class="cell"><span class="eyebrow">Público</span><h3>Lo ve todo el mundo</h3><p>Como este taller.</p></div>
+      <div class="cell is-key"><span class="eyebrow">Privado</span><h3>Solo tú y quien invites</h3><p>Tu cerebro va aquí. Siempre.</p></div>
+    </div>
+    <div class="stack">
+      <span class="eyebrow">No hace falta aprender comandos. Pídeselo a Claude:</span>
+      <ol class="how">
+        <li><span><i>«Crea un repo privado en mi GitHub con esta carpeta.»</i></span></li>
+        <li><span><i>«Guarda mis cambios y súbelos a GitHub.»</i> <span class="muted">· commit y push</span></span></li>
+        <li><span><i>«Trae lo último de GitHub.»</i> <span class="muted">· pull</span></span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ 06 Audio -->
+<section class="slide" id="audio" data-title="Del audio al cerebro">
+  <div class="slide-head"><span class="eyebrow">06 · Del audio al cerebro</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <header>
+      <h2>Del audio <em>al cerebro</em></h2>
+      <p class="lead">Lo más importante no se escribe: se dice. En llamadas, en audios, paseando. Si no lo capturas, la IA nunca lo sabrá.</p>
+    </header>
+    <ol class="pipe">
+      <li><svg class="icon"><use href="#i-mic"/></svg><span class="eyebrow">01</span><strong>Audio</strong><span>una reunión o una nota de voz</span></li>
+      <li><svg class="icon"><use href="#i-doc"/></svg><span class="eyebrow">02</span><strong>Texto</strong><span>la transcripción, automática</span></li>
+      <li><svg class="icon"><use href="#i-spark"/></svg><span class="eyebrow">03</span><strong>Claude resume</strong><span>decisiones y tareas</span></li>
+      <li><svg class="icon"><use href="#i-folder"/></svg><span class="eyebrow">04</span><strong>Cerebro</strong><span><code>meetings/</code> nuevo y <code>projects/</code> al día</span></li>
+    </ol>
+    <p class="more"><span>Para transcribir: apps de reuniones (Granola, Otter, Fireflies), las notas de voz del iPhone o, en tu ordenador y gratis, Whisper o Parakeet.</span><a href="../base/05-meetings-and-voice-notes.md">Guía 05 · Reuniones y notas de voz</a></p>
+  </div>
+</section>
+
+<section class="slide" id="demo" data-title="Demo en directo">
+  <div class="slide-head"><span class="eyebrow">06 · Demo en directo</span><span class="eyebrow">Pista 1 · Base</span></div>
+  <div class="slide-body">
+    <h2>Ahora, <em>en directo</em></h2>
+    <div class="cols cols-7-5">
+      <div class="stack">
+        <span class="eyebrow prompt-label">Pegas la transcripción y esto:</span>
+        <pre class="prompt">Esta es la transcripción de una nota de voz mía.
+Haz tres cosas:
+1. Crea un resumen en brain/meetings/ con la
+   plantilla _template.md: decisiones y tareas.
+2. Actualiza los archivos del cerebro que toque.
+3. Enséñame qué has cambiado en cada archivo.</pre>
+      </div>
+      <div class="stack-lg">
+        <div class="stack">
+          <span class="eyebrow">Y luego, la prueba</span>
+          <p class="case-quote" style="font-size:2.3rem">¿Qué decidí sobre X y cuál es el siguiente paso?</p>
+        </div>
+        <p class="muted">Atajo: <i>«Usa la skill meeting-to-brain con esta transcripción.»</i></p>
+        <p class="muted">Avisa siempre de que grabas. Guarda el resumen, no el audio.</p>
+      </div>
+    </div>
+    <p class="more"><a href="../base/exercises/03-audio-to-brain.md">Ejercicio 03 · Del audio al cerebro</a><a href="../demo/">Material de la demo</a></p>
+  </div>
+</section>
+
+<!-- ================================================================ 07 Superpoderes -->
+<section class="slide slide--dark" id="superpoderes" data-title="Superpoderes">
+  <div class="slide-head"><span class="eyebrow">07 · Pista 2</span><span class="eyebrow">Opcional</span></div>
+  <div class="slide-body">
+    <header>
+      <h2><em>Superpoderes</em></h2>
+      <p class="lead">Para quien quiera ir más allá. Hoy solo la idea: cada pieza tiene su guía en el repositorio.</p>
+    </header>
+    <ol class="sp-list">
+      <li><a href="#permisos"><span class="eyebrow">01</span><span><strong>Claude Code, con permisos</strong><small>Qué puede hacer y cuándo pregunta</small></span></a></li>
+      <li><a href="#github"><span class="eyebrow">02</span><span><strong>GitHub</strong><small>main, pull y push (ya visto)</small></span></a></li>
+      <li><a href="#tokens"><span class="eyebrow">03</span><span><strong>Tokens y .env</strong><small>Llaves y dónde guardarlas</small></span></a></li>
+      <li><a href="#servidor"><span class="eyebrow">04 · 06</span><span><strong>Servidor, red privada y dominio</strong><small>Hetzner, Tailscale y Cloudflare</small></span></a></li>
+      <li><a href="#artifacts"><span class="eyebrow">07</span><span><strong>Artifacts</strong><small>Prototipos en segundos</small></span></a></li>
+      <li><a href="#app-iphone"><span class="eyebrow">08</span><span><strong>Tu app en el iPhone</strong><small>Una web que parece app</small></span></a></li>
+    </ol>
+  </div>
+</section>
+
+<section class="slide" id="permisos" data-title="Claude Code, con permisos">
+  <div class="slide-head"><span class="eyebrow">07 · Superpoderes · 01</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
+  <div class="slide-body">
+    <header>
+      <h2>Claude Code, <em>con permisos</em></h2>
+      <p class="lead">Puede crear archivos, instalar programas y ejecutar cosas en tu ordenador. Por eso te pide permiso.</p>
+    </header>
+    <div class="cols cols-3">
+      <div class="cell"><span class="eyebrow">01</span><h3>Lee cada petición</h3><p>Si tiene sentido para lo que le has pedido, acepta.</p></div>
+      <div class="cell is-key"><span class="eyebrow">02</span><h3>Si no la entiendes, pregunta</h3><p><i>«¿Qué vas a hacer exactamente?»</i> Te lo explica antes de tocar nada.</p></div>
+      <div class="cell"><span class="eyebrow">03</span><h3>Confía poco a poco</h3><p>Cuando una tarea se repite y te fías, puedes dejar que no vuelva a preguntar por ella.</p></div>
+    </div>
+    <p class="more"><span>Conectores (calendario, correo, Drive): en la app, Ajustes y luego Conectores.</span><a href="../superpowers/01-claude-code-permissions.md">Guía · Permisos</a></p>
+  </div>
+</section>
+
+<section class="slide" id="tokens" data-title="Tokens y .env">
+  <div class="slide-head"><span class="eyebrow">07 · Superpoderes · 03</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
+  <div class="slide-body">
+    <h2>Tokens y <em>.env</em></h2>
+    <div class="cols cols-7-5 align-center">
+      <dl class="defs" style="grid-template-columns:minmax(0,1fr)">
+        <div><dt>Token de API</dt><dd>Una contraseña larga para que una app hable con otra.</dd><dd>La llave de un buzón: quien la tiene, entra.</dd></div>
+        <div><dt>.env</dt><dd>El archivo donde guardas esas llaves, lejos de lo que compartes.</dd><dd>La caja fuerte, no el pósit en la pantalla.</dd></div>
+      </dl>
+      <div class="folder">
+        <span class="eyebrow">Tu carpeta · al hacer push</span>
+        <ul>
+          <li><span>brain/</span><span class="ok">se sube</span></li>
+          <li><span>base/</span><span class="ok">se sube</span></li>
+          <li><span>.env</span><span class="no">nunca se sube</span></li>
+        </ul>
+<pre>NOMBRE_DE_LA_LLAVE=valor
+# .gitignore le dice a Git que ignore .env</pre>
+      </div>
+    </div>
+    <p class="more"><span>Si una llave se filtra, cámbiala en la web del servicio. Una llave por uso.</span><a href="../superpowers/03-api-tokens-and-env.md">Guía · Tokens y .env</a></p>
+  </div>
+</section>
+
+<section class="slide" id="servidor" data-title="Servidor, red privada y dominio">
+  <div class="slide-head"><span class="eyebrow">07 · Superpoderes · 04 a 06</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
+  <div class="slide-body">
+    <header>
+      <h2>Servidor, red privada <em>y dominio</em></h2>
+      <p class="lead">Para que tus agentes y apps funcionen aunque tu ordenador esté apagado.</p>
+    </header>
+    <div class="fig-wrap" style="--ar: 2.79; --fh: 34vh">
+      <svg class="fig fig-wide" viewBox="0 0 1200 430" role="img" aria-label="Tu móvil y tu portátil entran al servidor por Tailscale, una red privada solo para tus dispositivos. El resto del mundo entra por Cloudflare, con tu dominio. El servidor de Hetzner tiene tus agentes y apps funcionando 24 horas.">
+        <rect class="ink dash brand" x="20" y="20" width="640" height="395" rx="6"/>
+        <use href="#i-key" x="38" y="34" width="38" height="38" style="color:var(--brand)"/>
+        <text class="cap" x="84" y="59" style="fill:var(--brand)">Tailscale · red privada: solo tus dispositivos</text>
+
+        <use href="#i-phone" x="75" y="95" width="110" height="110"/>
+        <text class="lbl" x="130" y="232" text-anchor="middle">Tu móvil</text>
+        <use href="#i-laptop" x="65" y="250" width="130" height="130"/>
+        <text class="lbl" x="130" y="396" text-anchor="middle">Tu portátil</text>
+
+        <line class="ink" x1="200" y1="160" x2="385" y2="205" marker-end="url(#ah)"/>
+        <line class="ink" x1="205" y1="318" x2="385" y2="245" marker-end="url(#ah)"/>
+
+        <use href="#i-server" x="385" y="140" width="170" height="170"/>
+        <text class="lbl" x="470" y="338" text-anchor="middle">Servidor</text>
+        <text class="cap" x="470" y="366" text-anchor="middle">Hetzner · 24/7</text>
+
+        <use href="#i-shield" x="725" y="145" width="140" height="140"/>
+        <text class="lbl" x="795" y="338" text-anchor="middle">Cloudflare</text>
+        <text class="cap" x="795" y="366" text-anchor="middle">tudominio.com</text>
+
+        <use href="#i-globe" x="1000" y="145" width="140" height="140"/>
+        <text class="lbl" x="1070" y="338" text-anchor="middle">Cualquiera</text>
+        <text class="cap" x="1070" y="366" text-anchor="middle">clientes, el mundo</text>
+
+        <line class="ink" x1="1000" y1="215" x2="878" y2="215" marker-end="url(#ah)"/>
+        <line class="ink" x1="722" y1="215" x2="562" y2="215" marker-end="url(#ah)"/>
+      </svg>
+      <svg class="fig fig-tall" viewBox="0 0 400 740" role="img" aria-label="Tu móvil y tu portátil entran al servidor por Tailscale, una red privada solo para tus dispositivos. El resto del mundo entra por Cloudflare, con tu dominio. El servidor de Hetzner tiene tus agentes y apps funcionando 24 horas.">
+        <rect class="ink dash brand" x="8" y="8" width="384" height="462" rx="6"/>
+        <use href="#i-key" x="22" y="20" width="30" height="30" style="color:var(--brand)"/>
+        <text class="cap" x="58" y="40" style="fill:var(--brand)">Tailscale · red privada</text>
+
+        <use href="#i-phone" x="55" y="70" width="90" height="90"/>
+        <text class="lbl" x="100" y="192" text-anchor="middle" style="font-size:22px">Tu móvil</text>
+        <use href="#i-laptop" x="245" y="60" width="110" height="110"/>
+        <text class="lbl" x="300" y="192" text-anchor="middle" style="font-size:22px">Tu portátil</text>
+
+        <line class="ink" x1="110" y1="210" x2="168" y2="262" marker-end="url(#ah)"/>
+        <line class="ink" x1="290" y1="210" x2="232" y2="262" marker-end="url(#ah)"/>
+
+        <use href="#i-server" x="125" y="250" width="150" height="150"/>
+        <text class="lbl" x="200" y="425" text-anchor="middle" style="font-size:22px">Servidor</text>
+        <text class="cap" x="200" y="450" text-anchor="middle">Hetzner · 24/7</text>
+
+        <path class="ink" d="M115 548 V325 H142" marker-end="url(#ah)"/>
+
+        <use href="#i-shield" x="60" y="550" width="110" height="110"/>
+        <text class="lbl" x="115" y="690" text-anchor="middle" style="font-size:22px">Cloudflare</text>
+        <text class="cap" x="115" y="714" text-anchor="middle">tudominio.com</text>
+
+        <use href="#i-globe" x="250" y="550" width="110" height="110"/>
+        <text class="lbl" x="305" y="690" text-anchor="middle" style="font-size:22px">Cualquiera</text>
+        <text class="cap" x="305" y="714" text-anchor="middle">el mundo</text>
+
+        <line class="ink" x1="250" y1="605" x2="180" y2="605" marker-end="url(#ah)"/>
+      </svg>
+    </div>
+    <p class="more"><span>Tres servicios, tres guías.</span><a href="../superpowers/04-hetzner-server.md">Guía · Hetzner</a><a href="../superpowers/05-tailscale.md">Guía · Tailscale</a><a href="../superpowers/06-cloudflare-domain-and-tunnel.md">Guía · Cloudflare</a></p>
+  </div>
+</section>
+
+<section class="slide" id="servidor-cual" data-title="¿Cuál uso?">
+  <div class="slide-head"><span class="eyebrow">07 · Superpoderes · 04 a 06</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
+  <div class="slide-body">
+    <h2>Tres piezas, <em>tres trabajos</em></h2>
+    <dl class="defs">
+      <div><dt>Hetzner</dt><dd>Un ordenador alquilado en internet, siempre encendido. Unos euros al mes.</dd><dd>La tienda alquilada donde vive tu app.</dd></div>
+      <div><dt>Tailscale</dt><dd>Una red privada: solo entran tus dispositivos. Nadie más sabe que existe.</dd><dd>Una llave que solo tienen tu móvil y tu portátil.</dd></div>
+      <div><dt>Cloudflare</dt><dd>Pone tu app en tu dominio y la protege.</dd><dd>El portero y el cartel de la puerta.</dd></div>
+    </dl>
+    <div class="cols cols-2">
+      <div class="cell"><span class="eyebrow">Algo solo para ti</span><h3>Tu panel, tu CRM, tu cerebro en línea</h3><p>Tailscale.</p></div>
+      <div class="cell is-key"><span class="eyebrow">Algo para enseñar</span><h3>Una web, una herramienta para clientes</h3><p>Cloudflare con tu dominio. Primero cierras con Tailscale; luego abres solo lo que deba ser público.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="artifacts" data-title="Artifacts">
+  <div class="slide-head"><span class="eyebrow">07 · Superpoderes · 07</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
+  <div class="slide-body">
+    <header>
+      <h2>Artifacts: <em>prototipos en segundos</em></h2>
+      <p class="lead">Páginas y mini apps que Claude crea y publica desde la conversación.</p>
+    </header>
+    <div class="cols cols-2">
+      <div class="cell"><span class="eyebrow">Perfectos para</span><h3>Probar ideas</h3><p>Paneles, calculadoras, presentaciones. Nada que instalar.</p></div>
+      <div class="cell is-key"><span class="eyebrow">Ojo</span><h3>Solo se comparten dentro de tu organización de Claude</h3><p>Para enseñarlo a un cliente o al mundo necesitas tu propia web. Por eso esta presentación es una web normal.</p></div>
+    </div>
+    <p class="more"><span>Si un Artifact lo usas cada día, pide a Claude Code que lo convierta en web app y súbela a tu servidor.</span><a href="../superpowers/07-claude-artifacts.md">Guía · Artifacts</a></p>
+  </div>
+</section>
+
+<section class="slide" id="app-iphone" data-title="Tu app en el iPhone">
+  <div class="slide-head"><span class="eyebrow">07 · Superpoderes · 08</span><span class="eyebrow">Pista 2 · Superpoderes</span></div>
+  <div class="slide-body">
+    <div class="cols cols-7-5 align-center">
+      <div class="stack-lg">
+        <header>
+          <h2>Tu app, <em>en el iPhone</em></h2>
+          <p class="lead" style="margin-top:1.2rem">Una web guardada en la pantalla de inicio que se abre y funciona como una app.</p>
+        </header>
+        <ol class="how">
+          <li>Abre tu web en Safari.</li>
+          <li>Pulsa el botón Compartir.</li>
+          <li>Elige «Añadir a pantalla de inicio».</li>
+        </ol>
+        <p class="muted">Idea, Claude Code la construye, tu servidor la mantiene, tú la abres desde el móvil.</p>
+      </div>
+      <div class="phone" aria-hidden="true">
+        <div class="phone-grid">
+          <div class="app"></div><div class="app"></div><div class="app"></div><div class="app"></div>
+          <div class="app"></div><div class="app is-mine">M</div><div class="app"></div><div class="app"></div>
+          <div class="app-label"></div><div class="app-label">mi app</div><div class="app-label"></div><div class="app-label"></div>
+          <div class="app"></div><div class="app"></div><div class="app"></div><div class="app"></div>
+        </div>
+      </div>
+    </div>
+    <p class="more"><a href="../superpowers/08-web-app-on-your-iphone.md">Guía · App en el iPhone</a><a href="../superpowers/09-challenge-make-it-an-app.md">Reto · Conviértelo en app</a></p>
+  </div>
+</section>
+
+<!-- ================================================================ 08 Ejercicios -->
+<section class="slide" id="ejercicios" data-title="Ejercicios">
+  <div class="slide-head"><span class="eyebrow">08 · Ejercicios</span><span class="eyebrow">Para seguir en casa</span></div>
+  <div class="slide-body">
+    <header>
+      <h2>Tu turno: <em>ejercicios</em></h2>
+      <p class="lead">Empieza por el primero. Escribe en Claude: <mark>Quiero hacer el ejercicio 1.</mark></p>
+    </header>
+    <ol class="ex-list">
+      <li><a href="../base/exercises/01-introduce-yourself.md"><span class="n">01</span><strong>Preséntate a la IA</strong><span class="level" title="Nivel 1 de 4"><i class="on"></i><i></i><i></i><i></i></span></a></li>
+      <li><a href="../base/exercises/02-with-and-without-brain.md"><span class="n">02</span><strong>La misma pregunta, con y sin cerebro</strong><span class="level" title="Nivel 1 de 4"><i class="on"></i><i></i><i></i><i></i></span></a></li>
+      <li><a href="../base/exercises/03-audio-to-brain.md"><span class="n">03</span><strong>Del audio al cerebro</strong><span class="level" title="Nivel 2 de 4"><i class="on"></i><i class="on"></i><i></i><i></i></span></a></li>
+      <li><a href="../base/exercises/04-automate-a-boring-task.md"><span class="n">04</span><strong>Quítate una tarea aburrida</strong><span class="level" title="Nivel 1 de 4"><i class="on"></i><i></i><i></i><i></i></span></a></li>
+      <li><a href="../base/exercises/05-screen-cvs.md"><span class="n">05</span><strong>Criba CVs para un puesto</strong><span class="level" title="Nivel 2 de 4"><i class="on"></i><i class="on"></i><i></i><i></i></span></a></li>
+      <li><a href="../base/exercises/06-linkedin-candidates.md"><span class="n">06</span><strong>Candidatos en LinkedIn</strong><span class="level" title="Nivel 2 de 4"><i class="on"></i><i class="on"></i><i></i><i></i></span></a></li>
+      <li><a href="../base/exercises/07-your-project-as-a-company.md"><span class="n">07</span><strong>Tu proyecto como empresa</strong><span class="level" title="Nivel 2 de 4"><i class="on"></i><i class="on"></i><i></i><i></i></span></a></li>
+      <li><a href="../base/exercises/08-weekly-sources-digest.md"><span class="n">08</span><strong>Resumen semanal de tus fuentes</strong><span class="level" title="Nivel 2 de 4"><i class="on"></i><i class="on"></i><i></i><i></i></span></a></li>
+      <li><a href="../base/exercises/09-ai-radar.md"><span class="n">09</span><strong>Radar de IA para tu sector</strong><span class="level" title="Nivel 3 de 4"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></a></li>
+      <li><a href="../superpowers/09-challenge-make-it-an-app.md"><span class="n">Reto</span><strong>Conviértelo en app</strong><span class="level" title="Nivel 4 de 4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></a></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================================================================ 09 Preguntas -->
+<section class="slide slide--dark slide--cover" id="preguntas" data-title="Preguntas">
+  <canvas class="dither" data-dither="hills" aria-hidden="true"></canvas>
+  <div class="slide-head"><span class="eyebrow">09 · Preguntas</span></div>
+  <div class="slide-body">
+    <div class="cover-copy" data-dither-copy>
+      <h1>¿<em>Preguntas</em>?</h1>
+      <p class="lead">Y cuando te atasques en casa, pregúntale a Claude: «Explícamelo como si tuviera diez años».</p>
+      <div class="cover-meta"><a href="../README.md">Todo el material: README del taller</a><a href="guion.html">Guion de la sesión</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<nav class="toc" id="toc" hidden aria-label="Índice">
+  <div class="toc-head"><span class="eyebrow">Índice · pulsa I o Esc para cerrar</span><button type="button" data-toc-close>Cerrar</button></div>
+  <ol></ol>
+  <p class="toc-foot more"><a href="guion.html">Guion de la sesión (para el ponente)</a><a href="../README.md">README del taller</a></p>
+</nav>
+
+<div class="chrome">
+  <button type="button" data-toc-open aria-label="Abrir índice">Crea tu cerebro IA</button>
+  <span class="keys" aria-hidden="true">← → avanzar · F pantalla completa · I índice</span>
+  <span data-counter aria-live="polite"></span>
+</div>
+<div class="progress" aria-hidden="true"><span data-progress></span></div>
+
+<script src="assets/dither.js"></script>
+<script src="assets/deck.js"></script>
+</body>
+</html>
