@@ -29,4 +29,4 @@ step at a time.
 ## ✅ You've got it if…
 - You use your app at least once outside the workshop. 🎉
 
-⬅️ [08 · Web app on your iPhone](08-web-app-on-your-iphone.md) · 🏠 [Track 2](README.md)
+⬅️ [08 · Web app on your iPhone](08-web-app-on-your-iphone.md) · ➡️ [10 · Your brand's website and email](10-your-brand-web-and-email.md)

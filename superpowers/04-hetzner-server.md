@@ -47,7 +47,7 @@ Steps I expect:
 Explain each step in one sentence before doing it.
 ```
 
-Expect roughly 5 to 7 euros a month for the smallest plan (prices change with location). Approve the price, and a minute later you have a server.
+The smallest plan costs from about 5 EUR a month (the price changes with the location). Approve the price, and a minute later you have a server.
 
 ## Step 5 · Claude secures it
 

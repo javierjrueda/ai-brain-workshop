@@ -15,6 +15,7 @@ You don't need any of this to get value from your brain. Do [Track 1](../base/RE
 | Try an app idea in seconds | [07 · Claude Artifacts](07-claude-artifacts.md) |
 | Have my own app on my iPhone (a tool, a blog) | [08 · A web app on your iPhone](08-web-app-on-your-iphone.md) |
 | Put it all together | [09 · Challenge: turn it into an app](09-challenge-make-it-an-app.md) |
+| Launch my brand: website, email on my domain, newsletter | [10 · Your brand's website and email](10-your-brand-web-and-email.md) |
 
 ## How the pieces fit
 
@@ -40,6 +41,9 @@ flowchart LR
 - Stuck? Tell Claude exactly what you see: *"I'm on the Cloudflare page and I don't see the Create Token button. Here's what I see: …"*
 
 ## Costs, roughly
-GitHub, Tailscale (personal) and Cloudflare (tunnel and DNS) are free for this use. A Hetzner server is a few euros a month. A domain is around 10 euros a year, depending on the ending (`.com`, `.es`…).
+GitHub, Tailscale (personal) and Cloudflare (tunnel and DNS) are free for this use. A Hetzner server costs from about 5 EUR a month. A domain is around 10 euros a year, depending on the ending (`.com`, `.es`…).
+
+## Ideas for class 2
+- Sending your newsletter by email to subscribers (sign-up form, list, sending).
 
 🏠 [Back to start](../README.md)

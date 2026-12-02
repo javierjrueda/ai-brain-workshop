@@ -8,6 +8,7 @@ You only need the Claude app on your computer (see [sheet 03](03-claude-app-and-
 
 | # | Sheet | In one sentence |
 |---|---|---|
+| 00 | [How AI works: the words you'll hear](00-how-ai-works.md) | Model, app, API, tools, MCP, agent, in plain words |
 | 01 | [Context and brain](01-context-and-brain.md) | Files that tell the AI who you are and how you work |
 | 02 | [Markdown](02-markdown.md) | Plain text with `#` for headings and `-` for lists |
 | 03 | [The Claude app and Claude Code](03-claude-app-and-claude-code.md) | Claude working inside a folder on your computer |
@@ -27,14 +28,19 @@ You only need the Claude app on your computer (see [sheet 03](03-claude-app-and-
 | 5 | [Screen CVs for a job offer](exercises/05-screen-cvs.md) | 🟡 | At home |
 | 6 | [Find candidates on LinkedIn](exercises/06-linkedin-candidates.md) | 🟠 | At home |
 | 7 | [Your project as a company](exercises/07-your-project-as-a-company.md) | 🟡 | At home |
-| 8 | [Weekly digest of your sources](exercises/08-weekly-sources-digest.md) | 🟡 | At home |
+| 8 | [Your personal newsletter](exercises/08-weekly-sources-digest.md) | 🟡 | At home |
 | 9 | [AI radar for your field](exercises/09-ai-radar.md) | 🟠 | At home |
+| 10 | [Your email manager](exercises/10-email-manager.md) | 🟡 | At home |
+| 11 | [Draft your LinkedIn posts](exercises/11-linkedin-posts.md) | 🟢 | At home |
+| 12 | [Your personal AI tutor](exercises/12-personal-ai-tutor.md) | 🟢 | At home |
 
 ## Worked examples (real cases, names changed)
 - [Who reached 75% attendance in a course](examples/training-attendance.md)
 - [All training hours of the year, for the accountant](examples/training-hours-report.md)
 - [Who is due a follow-up meeting, and free slots](examples/follow-up-meetings.md)
 - [Pick up an old conversation with new feedback](examples/resume-a-conversation.md)
+
+Lost with a word? See the [glossary](../glossary.md). Want to keep learning? See [resources](../resources.md).
 
 ## When you finish
 You have a brain that knows you and at least one task that is now a single sentence. That's enough to keep going on your own: ask Claude, it will guide you.

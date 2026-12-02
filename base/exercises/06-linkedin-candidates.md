@@ -11,7 +11,7 @@
 | Scores the profiles you give it | Open the profiles and save them |
 | Drafts a first message per person | Read, edit and send each message |
 
-Claude never logs into LinkedIn or sends anything. LinkedIn doesn't allow automated activity, and the messages go out with your name on them.
+Claude never logs into LinkedIn or sends anything. LinkedIn doesn't allow automated activity and restricts or bans accounts that use it, so doing these steps by hand protects your account. The messages also go out with your name on them.
 
 ## Step 1 · The search
 

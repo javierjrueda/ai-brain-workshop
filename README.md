@@ -24,6 +24,7 @@ To take work off your plate just by talking normally. Real examples from people 
 - 🤝 *"Who haven't I had a follow-up meeting with this month? Find me some slots."*
 - 📄 *"Rank these CVs against the job offer and tell me why."*
 - 🧠 *"Remember what we discussed with the bakery client? Pick it up, I have new feedback."*
+- ✉️ *"Go through today's emails, sort them and draft the replies. Don't send anything."*
 
 **You don't have to open or review your brain.** Claude reads and updates it for you; you just talk.
 
@@ -33,7 +34,7 @@ To take work off your plate just by talking normally. Real examples from people 
 
 1. **Install Claude** on your computer: <https://claude.ai/download>. You need a paid plan (Pro or higher) to use Claude Code.
 2. **Download this repo.** Green **Code → Download ZIP** button, then unzip it. (If you already use Git: `git clone` this repo.)
-3. **Open the folder with Claude Code.** In the Claude app, go to the **Code** tab and choose the folder you just unzipped. (Codex works too: it reads `AGENTS.md`, which is the same file.)
+3. **Open the folder with Claude Code.** In the Claude app, go to the **Code** tab and choose the folder you just unzipped. (Codex works too: it reads `AGENTS.md`, which is the same file. Never want to see a command? The app's **Cowork** tab is the no-code door for office tasks: see [sheet 00](base/00-how-ai-works.md#chat-cowork-and-claude-code). The workshop follows the Code tab.)
 4. **Type:** `Hi, I want to start the workshop. Guide me.`
    Claude reads [`CLAUDE.md`](CLAUDE.md) and becomes your teacher.
 5. **Do [exercise 1](base/exercises/01-introduce-yourself.md):** Claude interviews you and writes your first brain file.
@@ -54,6 +55,7 @@ To take work off your plate just by talking normally. Real examples from people 
 
 | Sheet | In one sentence |
 |---|---|
+| [00 · How AI works](base/00-how-ai-works.md) | Model, app, API, tools, MCP, agent, in plain words |
 | [01 · Context and brain](base/01-context-and-brain.md) | Files that tell the AI who you are and how you work |
 | [02 · Markdown](base/02-markdown.md) | Plain text with `#` for headings and `-` for lists |
 | [03 · The Claude app and Claude Code](base/03-claude-app-and-claude-code.md) | Claude working inside a folder on your computer |
@@ -62,7 +64,7 @@ To take work off your plate just by talking normally. Real examples from people 
 | [06 · Automate a boring task](base/06-automate-a-boring-task.md) | Data + rule + result, saved as a recipe |
 | [07 · Recruiting with AI](base/07-recruiting-with-ai.md) | Screen CVs and find candidates; you decide and send |
 
-Exercises: [1 Introduce yourself](base/exercises/01-introduce-yourself.md) · [2 With and without a brain](base/exercises/02-with-and-without-brain.md) · [3 From audio to brain](base/exercises/03-audio-to-brain.md) · [4 Get rid of a boring task](base/exercises/04-automate-a-boring-task.md) · [5 Screen CVs](base/exercises/05-screen-cvs.md) · [6 LinkedIn candidates](base/exercises/06-linkedin-candidates.md) · [7 Your project as a company](base/exercises/07-your-project-as-a-company.md) · [8 Weekly digest](base/exercises/08-weekly-sources-digest.md) · [9 AI radar](base/exercises/09-ai-radar.md)
+Exercises: [1 Introduce yourself](base/exercises/01-introduce-yourself.md) · [2 With and without a brain](base/exercises/02-with-and-without-brain.md) · [3 From audio to brain](base/exercises/03-audio-to-brain.md) · [4 Get rid of a boring task](base/exercises/04-automate-a-boring-task.md) · [5 Screen CVs](base/exercises/05-screen-cvs.md) · [6 LinkedIn candidates](base/exercises/06-linkedin-candidates.md) · [7 Your project as a company](base/exercises/07-your-project-as-a-company.md) · [8 Your personal newsletter](base/exercises/08-weekly-sources-digest.md) · [9 AI radar](base/exercises/09-ai-radar.md) · [10 Email manager](base/exercises/10-email-manager.md) · [11 LinkedIn posts](base/exercises/11-linkedin-posts.md) · [12 Personal AI tutor](base/exercises/12-personal-ai-tutor.md)
 
 ### Track 2 · Superpowers ⚡
 
@@ -77,6 +79,12 @@ Exercises: [1 Introduce yourself](base/exercises/01-introduce-yourself.md) · [2
 | [07 · Claude Artifacts](superpowers/07-claude-artifacts.md) | Instant mini apps, shareable inside your organization |
 | [08 · A web app on your iPhone](superpowers/08-web-app-on-your-iphone.md) | A tool or a blog with its own icon on your phone |
 | [09 · Challenge](superpowers/09-challenge-make-it-an-app.md) | Turn one of your tasks into an app you use daily |
+| [10 · Your brand's website and email](superpowers/10-your-brand-web-and-email.md) | Website, email on your domain and newsletter for a new brand |
+
+### Words and resources 📚
+
+- [Glossary](glossary.md): every technical word in one line.
+- [Resources](resources.md): official docs, free courses and where to get your work checked.
 
 ---
 
@@ -88,6 +96,8 @@ ai-brain-workshop/
 ├── CLAUDE.md        ← instructions that turn Claude into your teacher
 ├── AGENTS.md        ← link to CLAUDE.md, so Codex reads the same
 ├── .env.example     ← template for your keys (Track 2)
+├── glossary.md      ← every technical word in one line
+├── resources.md     ← where to keep learning
 ├── brain/           ← YOUR brain: an empty template to fill in
 │   ├── CLAUDE.md    ← the brain's map and rules (+ AGENTS.md link)
 │   ├── about-me.md, my-work.md, sources.md
