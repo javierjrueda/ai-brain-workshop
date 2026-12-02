@@ -1,0 +1,8 @@
+# Private folder: only its README is uploaded
+personal/*
+!personal/README.md
+
+# Secrets
+.env
+.env.*
+!.env.example

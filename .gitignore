@@ -1,0 +1,17 @@
+# Secrets: never upload
+.env
+.env.*
+!.env.example
+
+# Audio and raw recordings (large and often private)
+*.m4a
+*.mp3
+*.wav
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Private brain folder
+brain/personal/*
+!brain/personal/README.md
