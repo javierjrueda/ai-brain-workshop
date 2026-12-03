@@ -11,7 +11,6 @@ A short list of sources to keep going after the workshop. Every link was checked
 | [AI Fluency: Framework & Foundations](https://anthropic.skilljar.com/ai-fluency-framework-foundations) | Free course: how to work *with* AI, beyond asking questions |
 | [AI Capabilities and Limitations](https://anthropic.skilljar.com/ai-capabilities-and-limitations) | Free course: what AI does well, and where it fails |
 | [AI Fluency for Creative Work](https://anthropic.skilljar.com/ai-fluency-for-creative-work) | Free course for designers and creative professionals |
-| [Introduction to Claude Cowork](https://anthropic.skilljar.com/introduction-to-claude-cowork) | Free course: the no-code agent in the Claude app |
 | [Elements of AI](https://www.elementsofai.com) | Free introduction to AI for non-experts, no maths (University of Helsinki) |
 
 ## Understand how it works
@@ -27,7 +26,6 @@ A short list of sources to keep going after the workshop. Every link was checked
 | Resource | What it is |
 |---|---|
 | [Claude Help Center](https://support.claude.com/en/) | How-tos for the Claude apps, plans and settings |
-| [Get started with Claude Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) | Official guide to Cowork |
 | [Claude Code docs](https://code.claude.com/docs/en/overview) | Everything about Claude Code: permissions, skills, settings |
 | [Claude Developer Platform docs](https://platform.claude.com/docs/en/home) | The API, for when you build your own tools (technical) |
 | [Anthropic newsroom](https://www.anthropic.com/news) | Official announcements of new models and features |

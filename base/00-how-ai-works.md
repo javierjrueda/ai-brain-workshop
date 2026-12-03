@@ -4,7 +4,7 @@
 
 ```mermaid
 flowchart LR
-    Y["🙋 You"] --> A["💬 Claude app<br/>(chat, Cowork, Code)"]
+    Y["🙋 You"] --> A["💬 Claude app<br/>(chat and Code)"]
     A -- "API" --> M["🧠 Model<br/>(the LLM)"]
     M -- "asks to use" --> T["🔧 Tools<br/>built-in + MCP"]
     T --> F["📁 Your files and brain<br/>📅 calendar · ✉️ email<br/>🎨 Blender, Rhino…"]
@@ -27,16 +27,16 @@ flowchart LR
 ## Why MCP counts as a tool
 The model on its own can only write text. It can't open Blender or read your inbox. An MCP server gives it new actions, like "create a cube" or "list today's emails", and the app runs them when the model asks (and when you allow it).
 
-## Chat, Cowork and Claude Code
-All three are the same Claude, in the same desktop app, with different reach:
+## Chat and Claude Code
+Both are the same Claude, in the same desktop app, with different reach:
 
-| | Chat | Cowork | Claude Code |
-|---|---|---|---|
-| **What it touches** | Only what you paste or upload, plus connectors | A folder on your computer and your connected apps | A folder on your computer, and it can run programs |
-| **Best for** | Questions, drafts, thinking out loud | Office work in several steps, with no terminal: organising files, creating documents | Your brain, files, Excel reports, building apps |
-| **Comparison** | An advisor on the phone | An assistant at your desk who uses your office tools | The same assistant, who can also build things |
+| | Chat | Claude Code |
+|---|---|---|
+| **What it touches** | Only what you paste or upload, plus connectors | A folder on your computer, and it can run programs |
+| **Best for** | Questions, drafts, thinking out loud | Your brain, files, Excel reports, building apps |
+| **Comparison** | An advisor on the phone who tells you where to click | An assistant at your desk who does it for you |
 
-Cowork brings the agent abilities of Claude Code to office work, and it's the simplest door if you never want to see a command. Both need a paid plan. This workshop uses **Claude Code** ([sheet 03](03-claude-app-and-claude-code.md)) as the main path, because it reads the brain's instructions and can also build apps later. Free course: [Introduction to Claude Cowork](https://anthropic.skilljar.com/introduction-to-claude-cowork).
+The app also has a **Cowork** tab, a halfway point between the two with less reach. This workshop skips it and goes straight to **Claude Code** ([sheet 03](03-claude-app-and-claude-code.md)): it reads the brain's instructions, works on your files and can build apps later. Code needs a paid plan.
 
 ## Chat vs agent in practice
 - **Chat:** *"Give me a recipe with what's in my fridge."* One question, one answer.

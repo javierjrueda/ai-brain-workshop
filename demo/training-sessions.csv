@@ -1,0 +1,11 @@
+person,course,provider,start_date,end_date,hours
+Person 01,Excel for reporting,Online Academy,2026-02-03,2026-02-05,12
+Person 02,Excel for reporting,Online Academy,2026-02-03,2026-02-05,12
+Person 01,Presenting with impact,Speak Studio,2026-03-10,2026-03-10,4
+Person 03,First aid at work,Red Cross,2026-04-14,2026-04-14,
+Person 04,Data protection basics,Legal Training Co,2026-05-20,2026-05-21,8
+Person 02,Presenting with impact,Speak Studio,2026-03-10,2026-03-10,4
+Person 05,Figma for teams,Design School,2026-06-02,2026-06-30,20
+Person 04,Data protection basics,Legal Training Co,2026-05-20,2026-05-21,8
+Person 03,Excel for reporting,Online Academy,2026-09-08,2026-09-10,12
+Person 05,AI at work,Online Academy,2026-10-15,2026-10-15,3

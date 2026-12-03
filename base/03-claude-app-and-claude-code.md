@@ -23,7 +23,7 @@ flowchart LR
 3. Choose a folder (for example, this workshop folder).
 4. Talk normally: *"Read my brain and tell me what's missing."*
 
-> 💡 The app also has a **Cowork** tab: Claude doing office tasks on your files, with no commands in sight. It's a good door for no-code work; this workshop uses the Code tab. See [sheet 00](00-how-ai-works.md#chat-cowork-and-claude-code).
+> 💡 The app also has a **Cowork** tab. Skip it: it does less than Code, and everything in this workshop happens in the Code tab. See [sheet 00](00-how-ai-works.md#chat-and-claude-code).
 
 > 📸 **What you see:** on the left, your conversations. In the middle, a big text box. Above or below it, the name of the folder Claude is working in. If the folder name is wrong, Claude can't see your brain.
 

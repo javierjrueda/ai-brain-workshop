@@ -19,7 +19,7 @@ Every technical word in this workshop, in one line, with where to read more. Ask
 | **Connector** | A ready-made link between Claude and an app (calendar, email, Drive). Built on MCP | [03](base/03-claude-app-and-claude-code.md) |
 | **Context** | Everything the model knows about your situation when it answers | [01](base/01-context-and-brain.md) |
 | **Context window** | How much text the model can keep in view at once | [00](base/00-how-ai-works.md) |
-| **Cowork** | A section of the Claude desktop app where Claude does multi-step office work on your files, with no terminal | [00](base/00-how-ai-works.md) |
+| **Cowork** | A tab of the Claude desktop app for office tasks on your files, halfway between chat and Claude Code. The workshop skips it and uses Claude Code | [00](base/00-how-ai-works.md) |
 | **DNS** | The internet's phone book: which name goes to which server | [Superpowers 06](superpowers/06-cloudflare-domain-and-tunnel.md) |
 | **Domain** | Your own address on the internet, like `yourname.com` | [Superpowers 06](superpowers/06-cloudflare-domain-and-tunnel.md) |
 | **`.env`** | The file where you keep API tokens, never uploaded | [Superpowers 03](superpowers/03-api-tokens-and-env.md) |

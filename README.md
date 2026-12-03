@@ -30,11 +30,20 @@ To take work off your plate just by talking normally. Real examples from people 
 
 ---
 
+## Before the class
+
+The workshop is two sessions of 2 hours: about 90 minutes of ideas and live demos, then 30 minutes with your own computer. Come ready so those 30 minutes are for your brain, not for installing:
+
+- [ ] **A paid plan.** Claude Pro or higher to use Claude Code. If you'd rather start with ChatGPT, its Codex works with this repo too.
+- [ ] **The Claude app installed** and signed in: <https://claude.ai/download>. Open the **Code** tab once to check it works.
+- [ ] **This repo downloaded** (step 2 below).
+- [ ] **A computer where you can install apps.** Many work laptops block it; if yours does, bring your personal one.
+
 ## Start in 5 steps
 
 1. **Install Claude** on your computer: <https://claude.ai/download>. You need a paid plan (Pro or higher) to use Claude Code.
 2. **Download this repo.** Green **Code → Download ZIP** button, then unzip it. (If you already use Git: `git clone` this repo.)
-3. **Open the folder with Claude Code.** In the Claude app, go to the **Code** tab and choose the folder you just unzipped. (Codex works too: it reads `AGENTS.md`, which is the same file. Never want to see a command? The app's **Cowork** tab is the no-code door for office tasks: see [sheet 00](base/00-how-ai-works.md#chat-cowork-and-claude-code). The workshop follows the Code tab.)
+3. **Open the folder with Claude Code.** In the Claude app, go to the **Code** tab and choose the folder you just unzipped. (Codex works too: it reads `AGENTS.md`, which is the same file. You'll also see a **Cowork** tab: skip it, the workshop goes straight to Code.)
 4. **Type:** `Hi, I want to start the workshop. Guide me.`
    Claude reads [`CLAUDE.md`](CLAUDE.md) and becomes your teacher.
 5. **Do [exercise 1](base/exercises/01-introduce-yourself.md):** Claude interviews you and writes your first brain file.
@@ -47,7 +56,7 @@ To take work off your plate just by talking normally. Real examples from people 
 |---|---|---|
 | **For** | Everyone | Whoever wants more independence |
 | **Code** | None | None by you; Claude does the technical part |
-| **When** | Class 1 | Class 2 and beyond, optional |
+| **When** | Session 1 (2 h) | Session 2 (2 h) and beyond |
 | **You leave with** | A brain that knows you, and boring tasks turned into one sentence | Your brain backed up, your own apps running 24/7, on your phone |
 | **Start** | [base/README.md](base/README.md) | [superpowers/README.md](superpowers/README.md) |
 
